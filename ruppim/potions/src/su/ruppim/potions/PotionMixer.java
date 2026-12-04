@@ -50,10 +50,11 @@ final class PotionMixer {
      * Совмещает два зелья. Возвращает null, если нельзя: разные виды (обычное/взрывное/туманное)
      * или у одного из зелий нет эффектов.
      */
-    static ItemStack combine(ItemStack first, ItemStack second) {
+    static ItemStack combine(ItemStack first, ItemStack second, int stackSize) {
         if (!accepts(first) || !accepts(second) || first.getType() != second.getType()) {
             return null;
         }
+        int pairs = Math.min(first.getAmount(), second.getAmount());
         Map<PotionEffectType, PotionEffect> merged = new LinkedHashMap<>();
         for (PotionEffect effect : effectsOf(first)) {
             merge(merged, effect);
@@ -69,6 +70,8 @@ final class PotionMixer {
         meta.displayName(Component.text("Смешанное зелье", NamedTextColor.LIGHT_PURPLE)
             .decoration(TextDecoration.ITALIC, false));
         result.setItemMeta(meta);
+        result.setData(io.papermc.paper.datacomponent.DataComponentTypes.MAX_STACK_SIZE, stackSize);
+        result.setAmount(pairs);
         return result;
     }
 

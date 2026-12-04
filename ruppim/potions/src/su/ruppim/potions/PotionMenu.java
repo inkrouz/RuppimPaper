@@ -23,9 +23,11 @@ final class PotionMenu implements InventoryHolder {
 
     private final Inventory inventory;
     private final int cost;
+    private final int stackSize;
 
-    PotionMenu(int cost) {
+    PotionMenu(int cost, int stackSize) {
         this.cost = cost;
+        this.stackSize = stackSize;
         this.inventory = Bukkit.createInventory(this, SIZE, Component.text("Наковальня зелий"));
         for (int slot = 0; slot < SIZE; slot++) {
             if (slot != FIRST && slot != SECOND && slot != RESULT) {
@@ -56,7 +58,7 @@ final class PotionMenu implements InventoryHolder {
 
     /** Результат совмещения для текущих входных слотов (null, если нельзя). */
     ItemStack preview() {
-        return PotionMixer.combine(this.inventory.getItem(FIRST), this.inventory.getItem(SECOND));
+        return PotionMixer.combine(this.inventory.getItem(FIRST), this.inventory.getItem(SECOND), this.stackSize);
     }
 
     void refresh() {
@@ -94,10 +96,17 @@ final class PotionMenu implements InventoryHolder {
             }
             player.setLevel(player.getLevel() - this.cost);
         }
-        this.inventory.setItem(FIRST, null);
-        this.inventory.setItem(SECOND, null);
+        int pairs = result.getAmount();
+        for (int slot : new int[] {FIRST, SECOND}) {
+            ItemStack rest = this.inventory.getItem(slot);
+            if (rest != null) {
+                rest.setAmount(rest.getAmount() - pairs);
+                this.inventory.setItem(slot, rest.getAmount() > 0 ? rest : null);
+            }
+        }
         give(player, result);
-        give(player, new ItemStack(Material.GLASS_BOTTLE));
+        ItemStack bottles = new ItemStack(Material.GLASS_BOTTLE, pairs);
+        give(player, bottles);
         player.playSound(player.getLocation(), org.bukkit.Sound.BLOCK_ANVIL_USE, 1.0F, 1.0F);
         this.refresh();
     }
@@ -111,6 +120,31 @@ final class PotionMenu implements InventoryHolder {
                 this.inventory.setItem(slot, null);
             }
         }
+    }
+
+    /** Кладёт стак из инвентаря игрока во входные слоты (докладывает к такому же). Возвращает остаток. */
+    ItemStack moveIn(ItemStack item) {
+        ItemStack left = item.clone();
+        for (int slot : new int[] {FIRST, SECOND}) {
+            if (left.isEmpty()) {
+                break;
+            }
+            ItemStack cur = this.inventory.getItem(slot);
+            if (cur == null) {
+                this.inventory.setItem(slot, left);
+                return ItemStack.empty();
+            }
+            if (cur.isSimilar(left)) {
+                int room = cur.getMaxStackSize() - cur.getAmount();
+                int moved = Math.min(room, left.getAmount());
+                if (moved > 0) {
+                    cur.setAmount(cur.getAmount() + moved);
+                    this.inventory.setItem(slot, cur);
+                    left.setAmount(left.getAmount() - moved);
+                }
+            }
+        }
+        return left;
     }
 
     static void give(Player player, ItemStack item) {

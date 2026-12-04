@@ -1,12 +1,12 @@
 name: RuppimPotions
 main: su.ruppim.potions.RuppimPotions
-version: "1.0.0"
+version: "1.1.0"
 api-version: "26.3"
 author: inkrouz
-description: Совмещение зелий в меню /potstack
+description: Стак зелий до 64 и совмещение зелий в меню /potstack
 commands:
   potstack:
-    description: "Наковальня зелий: совмещение двух зелий"
+    description: Стак зелий до 64 и совмещение зелий в меню /potstack
     usage: /potstack
     permission: ruppimpotions.use
 permissions:
