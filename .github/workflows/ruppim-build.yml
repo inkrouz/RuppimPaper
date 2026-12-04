@@ -1,0 +1,36 @@
+name: Ruppim Build
+
+on:
+  push:
+    branches: [ruppim-potions, main-ruppim]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-java@v5
+        with:
+          java-version: 25
+          distribution: zulu
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Apply patches
+        run: |
+          git config --global user.email "no-reply@github.com"
+          git config --global user.name "GitHub Actions"
+          ./gradlew applyPatches --stacktrace
+      - name: Create Paperclip jar
+        run: ./gradlew createPaperclipJar --stacktrace
+      - name: Upload core
+        uses: actions/upload-artifact@v7
+        with:
+          name: ruppim-paper-core
+          path: paper-server/build/libs/paper-paperclip-*.jar
+      - name: Upload potions plugin
+        uses: actions/upload-artifact@v7
+        with:
+          name: RuppimPotions
+          path: ruppim/potions/RuppimPotions-paper.jar
