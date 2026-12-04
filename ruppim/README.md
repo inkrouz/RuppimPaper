@@ -11,3 +11,6 @@
 Правила совмещения в Lumi лежат в `MixedPotion.compute` внутри ядра, оттуда не взяты, это допущения.
 
 Статус: плагин компилируется против paper-api 26.3 build 273, на живом сервере не запускался. Ядро Paper не изменено.
+
+## Единый jar
+Workflow `Ruppim Build` собирает Paperclip-ядро и вшивает в него плагин и запуск `ruppim/launcher`. Артефакт `ruppim-paper` — один jar: при старте он ставит `plugins/RuppimPotions.jar` и запускает Paper.

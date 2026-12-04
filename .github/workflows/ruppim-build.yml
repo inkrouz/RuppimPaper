@@ -24,13 +24,17 @@ jobs:
           ./gradlew applyPatches --stacktrace
       - name: Create Paperclip jar
         run: ./gradlew createPaperclipJar --stacktrace
-      - name: Upload core
+      - name: Bundle potions plugin into one jar
+        run: |
+          JAR=$(ls paper-server/build/libs/paper-paperclip-*.jar | grep -v -E 'sources|javadoc' | head -n1)
+          echo "Paperclip: $JAR"
+          mkdir -p build-ruppim/classes build-ruppim/res/ruppim
+          cp ruppim/potions/RuppimPotions-paper.jar build-ruppim/res/ruppim/RuppimPotions.jar
+          javac -encoding UTF-8 --release 25 -cp "$JAR" -d build-ruppim/classes ruppim/launcher/src/su/ruppim/launcher/RuppimLauncher.java
+          cp "$JAR" ruppim-paper.jar
+          jar --update --file ruppim-paper.jar --main-class su.ruppim.launcher.RuppimLauncher -C build-ruppim/classes . -C build-ruppim/res .
+      - name: Upload single jar
         uses: actions/upload-artifact@v7
         with:
-          name: ruppim-paper-core
-          path: paper-server/build/libs/paper-paperclip-*.jar
-      - name: Upload potions plugin
-        uses: actions/upload-artifact@v7
-        with:
-          name: RuppimPotions
-          path: ruppim/potions/RuppimPotions-paper.jar
+          name: ruppim-paper
+          path: ruppim-paper.jar
