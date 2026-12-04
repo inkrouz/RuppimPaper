@@ -27,7 +27,7 @@ import org.bukkit.potion.PotionType;
  */
 final class PotionMixer {
     static final int MAX_EFFECTS = 5;
-    private static final NamespacedKey KINDS = new NamespacedKey("ruppim", "mix_kinds");
+    private static final NamespacedKey KINDS = PotionModels.KINDS_KEY;
 
     private PotionMixer() {
     }
@@ -127,6 +127,10 @@ final class PotionMixer {
         result.setData(DataComponentTypes.TOOLTIP_DISPLAY,
             TooltipDisplay.tooltipDisplay().addHiddenComponents(DataComponentTypes.POTION_CONTENTS).build());
         result.setData(DataComponentTypes.MAX_STACK_SIZE, stackSize);
+        net.kyori.adventure.key.Key model = PotionModels.model(result);
+        if (model != null) {
+            result.setData(DataComponentTypes.ITEM_MODEL, model);
+        }
         result.setAmount(Math.min(first.getAmount(), second.getAmount()));
         return result;
     }

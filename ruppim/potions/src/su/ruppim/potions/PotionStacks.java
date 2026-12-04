@@ -1,6 +1,7 @@
 package su.ruppim.potions;
 
 import io.papermc.paper.datacomponent.DataComponentTypes;
+import net.kyori.adventure.key.Key;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 
@@ -18,7 +19,14 @@ final class PotionStacks {
 
     /** Нужно ли выставить размер стака этому предмету. */
     boolean needs(ItemStack item) {
-        return PotionMixer.isPotion(item) && !item.isEmpty() && item.getMaxStackSize() != this.size;
+        if (!PotionMixer.isPotion(item) || item.isEmpty()) {
+            return false;
+        }
+        if (item.getMaxStackSize() != this.size) {
+            return true;
+        }
+        Key model = PotionModels.model(item);
+        return model != null && !model.equals(item.getData(DataComponentTypes.ITEM_MODEL));
     }
 
     /** Возвращает копию зелья с нужным размером стака, либо сам предмет, если он не зелье. */
@@ -28,6 +36,10 @@ final class PotionStacks {
         }
         ItemStack copy = item.clone();
         copy.setData(DataComponentTypes.MAX_STACK_SIZE, this.size);
+        Key model = PotionModels.model(copy);
+        if (model != null) {
+            copy.setData(DataComponentTypes.ITEM_MODEL, model);
+        }
         return copy;
     }
 

@@ -14,3 +14,9 @@
 
 ## Единый jar
 Workflow `Ruppim Build` собирает Paperclip-ядро и вшивает в него плагин и запуск `ruppim/launcher`. Артефакт `ruppim-paper` — один jar: при старте он ставит `plugins/RuppimPotions.jar` и запускает Paper.
+
+
+## Зелья как в Ruppim (Bedrock через Geyser)
+Каждое зелье получает модель предмета `ruppim:potion_N` (взрывные `potion_splash_N`, туманные `potion_lingering_N`, смеси из двух видов `potion_mix_A_B`, прочие смеси `potion_47`). В `geyser/ruppim_potions.json` для каждой модели описан кастомный предмет Geyser с `max_stack_size` 64 (питьевые ещё с анимацией питья) и иконкой `ruppim_<p|s|l|mix>_...` из `ruppim_icons.mcpack`. Номера зелий взяты из `PotionVariants`/`PotionType` форка Ruppim.
+Файл маппинга кладётся в `Geyser-Spigot/custom_mappings/`, пак в `Geyser-Spigot/packs/`. `launcher/RuppimLauncher.java` делает это сам и ставит плагин в `plugins/` (jar с лаунчером собирается из ядра Paperclip отдельно).
+Java-клиент такие предметы покажет без текстуры: сервер рассчитан на Bedrock-клиентов.

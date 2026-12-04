@@ -1,0 +1,4583 @@
+{
+ "format_version": 2,
+ "items": {
+  "minecraft:potion": [
+   {
+    "bedrock_identifier": "ruppim:potion_0",
+    "model": "ruppim:potion_0",
+    "bedrock_options": {
+     "icon": "ruppim_p_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_1",
+    "model": "ruppim:potion_1",
+    "bedrock_options": {
+     "icon": "ruppim_p_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_2",
+    "model": "ruppim:potion_2",
+    "bedrock_options": {
+     "icon": "ruppim_p_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_3",
+    "model": "ruppim:potion_3",
+    "bedrock_options": {
+     "icon": "ruppim_p_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_4",
+    "model": "ruppim:potion_4",
+    "bedrock_options": {
+     "icon": "ruppim_p_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_5",
+    "model": "ruppim:potion_5",
+    "bedrock_options": {
+     "icon": "ruppim_p_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_6",
+    "model": "ruppim:potion_6",
+    "bedrock_options": {
+     "icon": "ruppim_p_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_7",
+    "model": "ruppim:potion_7",
+    "bedrock_options": {
+     "icon": "ruppim_p_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_8",
+    "model": "ruppim:potion_8",
+    "bedrock_options": {
+     "icon": "ruppim_p_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_9",
+    "model": "ruppim:potion_9",
+    "bedrock_options": {
+     "icon": "ruppim_p_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_10",
+    "model": "ruppim:potion_10",
+    "bedrock_options": {
+     "icon": "ruppim_p_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_11",
+    "model": "ruppim:potion_11",
+    "bedrock_options": {
+     "icon": "ruppim_p_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_12",
+    "model": "ruppim:potion_12",
+    "bedrock_options": {
+     "icon": "ruppim_p_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_13",
+    "model": "ruppim:potion_13",
+    "bedrock_options": {
+     "icon": "ruppim_p_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_14",
+    "model": "ruppim:potion_14",
+    "bedrock_options": {
+     "icon": "ruppim_p_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_15",
+    "model": "ruppim:potion_15",
+    "bedrock_options": {
+     "icon": "ruppim_p_15"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_16",
+    "model": "ruppim:potion_16",
+    "bedrock_options": {
+     "icon": "ruppim_p_16"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_17",
+    "model": "ruppim:potion_17",
+    "bedrock_options": {
+     "icon": "ruppim_p_17"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_18",
+    "model": "ruppim:potion_18",
+    "bedrock_options": {
+     "icon": "ruppim_p_18"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_19",
+    "model": "ruppim:potion_19",
+    "bedrock_options": {
+     "icon": "ruppim_p_19"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_20",
+    "model": "ruppim:potion_20",
+    "bedrock_options": {
+     "icon": "ruppim_p_20"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_21",
+    "model": "ruppim:potion_21",
+    "bedrock_options": {
+     "icon": "ruppim_p_21"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_22",
+    "model": "ruppim:potion_22",
+    "bedrock_options": {
+     "icon": "ruppim_p_22"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_23",
+    "model": "ruppim:potion_23",
+    "bedrock_options": {
+     "icon": "ruppim_p_23"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_24",
+    "model": "ruppim:potion_24",
+    "bedrock_options": {
+     "icon": "ruppim_p_24"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_25",
+    "model": "ruppim:potion_25",
+    "bedrock_options": {
+     "icon": "ruppim_p_25"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_26",
+    "model": "ruppim:potion_26",
+    "bedrock_options": {
+     "icon": "ruppim_p_26"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_27",
+    "model": "ruppim:potion_27",
+    "bedrock_options": {
+     "icon": "ruppim_p_27"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_28",
+    "model": "ruppim:potion_28",
+    "bedrock_options": {
+     "icon": "ruppim_p_28"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_29",
+    "model": "ruppim:potion_29",
+    "bedrock_options": {
+     "icon": "ruppim_p_29"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_30",
+    "model": "ruppim:potion_30",
+    "bedrock_options": {
+     "icon": "ruppim_p_30"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_31",
+    "model": "ruppim:potion_31",
+    "bedrock_options": {
+     "icon": "ruppim_p_31"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_32",
+    "model": "ruppim:potion_32",
+    "bedrock_options": {
+     "icon": "ruppim_p_32"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_33",
+    "model": "ruppim:potion_33",
+    "bedrock_options": {
+     "icon": "ruppim_p_33"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_34",
+    "model": "ruppim:potion_34",
+    "bedrock_options": {
+     "icon": "ruppim_p_34"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_35",
+    "model": "ruppim:potion_35",
+    "bedrock_options": {
+     "icon": "ruppim_p_35"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_36",
+    "model": "ruppim:potion_36",
+    "bedrock_options": {
+     "icon": "ruppim_p_36"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_37",
+    "model": "ruppim:potion_37",
+    "bedrock_options": {
+     "icon": "ruppim_p_37"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_38",
+    "model": "ruppim:potion_38",
+    "bedrock_options": {
+     "icon": "ruppim_p_38"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_39",
+    "model": "ruppim:potion_39",
+    "bedrock_options": {
+     "icon": "ruppim_p_39"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_40",
+    "model": "ruppim:potion_40",
+    "bedrock_options": {
+     "icon": "ruppim_p_40"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_41",
+    "model": "ruppim:potion_41",
+    "bedrock_options": {
+     "icon": "ruppim_p_41"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_42",
+    "model": "ruppim:potion_42",
+    "bedrock_options": {
+     "icon": "ruppim_p_42"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_43",
+    "model": "ruppim:potion_43",
+    "bedrock_options": {
+     "icon": "ruppim_p_43"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_44",
+    "model": "ruppim:potion_44",
+    "bedrock_options": {
+     "icon": "ruppim_p_44"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_45",
+    "model": "ruppim:potion_45",
+    "bedrock_options": {
+     "icon": "ruppim_p_45"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_46",
+    "model": "ruppim:potion_46",
+    "bedrock_options": {
+     "icon": "ruppim_p_46"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_47",
+    "model": "ruppim:potion_47",
+    "bedrock_options": {
+     "icon": "ruppim_p_47"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_1",
+    "model": "ruppim:potion_mix_0_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_2",
+    "model": "ruppim:potion_mix_0_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_3",
+    "model": "ruppim:potion_mix_0_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_4",
+    "model": "ruppim:potion_mix_0_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_5",
+    "model": "ruppim:potion_mix_0_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_6",
+    "model": "ruppim:potion_mix_0_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_7",
+    "model": "ruppim:potion_mix_0_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_8",
+    "model": "ruppim:potion_mix_0_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_9",
+    "model": "ruppim:potion_mix_0_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_10",
+    "model": "ruppim:potion_mix_0_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_11",
+    "model": "ruppim:potion_mix_0_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_12",
+    "model": "ruppim:potion_mix_0_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_13",
+    "model": "ruppim:potion_mix_0_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_0_14",
+    "model": "ruppim:potion_mix_0_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_0_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_0",
+    "model": "ruppim:potion_mix_1_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_2",
+    "model": "ruppim:potion_mix_1_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_3",
+    "model": "ruppim:potion_mix_1_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_4",
+    "model": "ruppim:potion_mix_1_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_5",
+    "model": "ruppim:potion_mix_1_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_6",
+    "model": "ruppim:potion_mix_1_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_7",
+    "model": "ruppim:potion_mix_1_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_8",
+    "model": "ruppim:potion_mix_1_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_9",
+    "model": "ruppim:potion_mix_1_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_10",
+    "model": "ruppim:potion_mix_1_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_11",
+    "model": "ruppim:potion_mix_1_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_12",
+    "model": "ruppim:potion_mix_1_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_13",
+    "model": "ruppim:potion_mix_1_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_1_14",
+    "model": "ruppim:potion_mix_1_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_1_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_0",
+    "model": "ruppim:potion_mix_2_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_1",
+    "model": "ruppim:potion_mix_2_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_3",
+    "model": "ruppim:potion_mix_2_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_4",
+    "model": "ruppim:potion_mix_2_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_5",
+    "model": "ruppim:potion_mix_2_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_6",
+    "model": "ruppim:potion_mix_2_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_7",
+    "model": "ruppim:potion_mix_2_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_8",
+    "model": "ruppim:potion_mix_2_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_9",
+    "model": "ruppim:potion_mix_2_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_10",
+    "model": "ruppim:potion_mix_2_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_11",
+    "model": "ruppim:potion_mix_2_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_12",
+    "model": "ruppim:potion_mix_2_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_13",
+    "model": "ruppim:potion_mix_2_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_2_14",
+    "model": "ruppim:potion_mix_2_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_2_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_0",
+    "model": "ruppim:potion_mix_3_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_1",
+    "model": "ruppim:potion_mix_3_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_2",
+    "model": "ruppim:potion_mix_3_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_4",
+    "model": "ruppim:potion_mix_3_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_5",
+    "model": "ruppim:potion_mix_3_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_6",
+    "model": "ruppim:potion_mix_3_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_7",
+    "model": "ruppim:potion_mix_3_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_8",
+    "model": "ruppim:potion_mix_3_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_9",
+    "model": "ruppim:potion_mix_3_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_10",
+    "model": "ruppim:potion_mix_3_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_11",
+    "model": "ruppim:potion_mix_3_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_12",
+    "model": "ruppim:potion_mix_3_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_13",
+    "model": "ruppim:potion_mix_3_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_3_14",
+    "model": "ruppim:potion_mix_3_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_3_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_0",
+    "model": "ruppim:potion_mix_4_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_1",
+    "model": "ruppim:potion_mix_4_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_2",
+    "model": "ruppim:potion_mix_4_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_3",
+    "model": "ruppim:potion_mix_4_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_5",
+    "model": "ruppim:potion_mix_4_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_6",
+    "model": "ruppim:potion_mix_4_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_7",
+    "model": "ruppim:potion_mix_4_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_8",
+    "model": "ruppim:potion_mix_4_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_9",
+    "model": "ruppim:potion_mix_4_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_10",
+    "model": "ruppim:potion_mix_4_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_11",
+    "model": "ruppim:potion_mix_4_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_12",
+    "model": "ruppim:potion_mix_4_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_13",
+    "model": "ruppim:potion_mix_4_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_4_14",
+    "model": "ruppim:potion_mix_4_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_4_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_0",
+    "model": "ruppim:potion_mix_5_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_1",
+    "model": "ruppim:potion_mix_5_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_2",
+    "model": "ruppim:potion_mix_5_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_3",
+    "model": "ruppim:potion_mix_5_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_4",
+    "model": "ruppim:potion_mix_5_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_6",
+    "model": "ruppim:potion_mix_5_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_7",
+    "model": "ruppim:potion_mix_5_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_8",
+    "model": "ruppim:potion_mix_5_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_9",
+    "model": "ruppim:potion_mix_5_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_10",
+    "model": "ruppim:potion_mix_5_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_11",
+    "model": "ruppim:potion_mix_5_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_12",
+    "model": "ruppim:potion_mix_5_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_13",
+    "model": "ruppim:potion_mix_5_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_5_14",
+    "model": "ruppim:potion_mix_5_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_5_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_0",
+    "model": "ruppim:potion_mix_6_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_1",
+    "model": "ruppim:potion_mix_6_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_2",
+    "model": "ruppim:potion_mix_6_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_3",
+    "model": "ruppim:potion_mix_6_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_4",
+    "model": "ruppim:potion_mix_6_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_5",
+    "model": "ruppim:potion_mix_6_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_7",
+    "model": "ruppim:potion_mix_6_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_8",
+    "model": "ruppim:potion_mix_6_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_9",
+    "model": "ruppim:potion_mix_6_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_10",
+    "model": "ruppim:potion_mix_6_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_11",
+    "model": "ruppim:potion_mix_6_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_12",
+    "model": "ruppim:potion_mix_6_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_13",
+    "model": "ruppim:potion_mix_6_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_6_14",
+    "model": "ruppim:potion_mix_6_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_6_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_0",
+    "model": "ruppim:potion_mix_7_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_1",
+    "model": "ruppim:potion_mix_7_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_2",
+    "model": "ruppim:potion_mix_7_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_3",
+    "model": "ruppim:potion_mix_7_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_4",
+    "model": "ruppim:potion_mix_7_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_5",
+    "model": "ruppim:potion_mix_7_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_6",
+    "model": "ruppim:potion_mix_7_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_8",
+    "model": "ruppim:potion_mix_7_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_9",
+    "model": "ruppim:potion_mix_7_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_10",
+    "model": "ruppim:potion_mix_7_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_11",
+    "model": "ruppim:potion_mix_7_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_12",
+    "model": "ruppim:potion_mix_7_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_13",
+    "model": "ruppim:potion_mix_7_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_7_14",
+    "model": "ruppim:potion_mix_7_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_7_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_0",
+    "model": "ruppim:potion_mix_8_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_1",
+    "model": "ruppim:potion_mix_8_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_2",
+    "model": "ruppim:potion_mix_8_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_3",
+    "model": "ruppim:potion_mix_8_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_4",
+    "model": "ruppim:potion_mix_8_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_5",
+    "model": "ruppim:potion_mix_8_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_6",
+    "model": "ruppim:potion_mix_8_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_7",
+    "model": "ruppim:potion_mix_8_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_9",
+    "model": "ruppim:potion_mix_8_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_10",
+    "model": "ruppim:potion_mix_8_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_11",
+    "model": "ruppim:potion_mix_8_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_12",
+    "model": "ruppim:potion_mix_8_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_13",
+    "model": "ruppim:potion_mix_8_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_8_14",
+    "model": "ruppim:potion_mix_8_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_8_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_0",
+    "model": "ruppim:potion_mix_9_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_1",
+    "model": "ruppim:potion_mix_9_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_2",
+    "model": "ruppim:potion_mix_9_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_3",
+    "model": "ruppim:potion_mix_9_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_4",
+    "model": "ruppim:potion_mix_9_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_5",
+    "model": "ruppim:potion_mix_9_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_6",
+    "model": "ruppim:potion_mix_9_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_7",
+    "model": "ruppim:potion_mix_9_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_8",
+    "model": "ruppim:potion_mix_9_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_10",
+    "model": "ruppim:potion_mix_9_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_11",
+    "model": "ruppim:potion_mix_9_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_12",
+    "model": "ruppim:potion_mix_9_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_13",
+    "model": "ruppim:potion_mix_9_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_9_14",
+    "model": "ruppim:potion_mix_9_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_9_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_0",
+    "model": "ruppim:potion_mix_10_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_1",
+    "model": "ruppim:potion_mix_10_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_2",
+    "model": "ruppim:potion_mix_10_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_3",
+    "model": "ruppim:potion_mix_10_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_4",
+    "model": "ruppim:potion_mix_10_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_5",
+    "model": "ruppim:potion_mix_10_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_6",
+    "model": "ruppim:potion_mix_10_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_7",
+    "model": "ruppim:potion_mix_10_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_8",
+    "model": "ruppim:potion_mix_10_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_9",
+    "model": "ruppim:potion_mix_10_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_11",
+    "model": "ruppim:potion_mix_10_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_12",
+    "model": "ruppim:potion_mix_10_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_13",
+    "model": "ruppim:potion_mix_10_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_10_14",
+    "model": "ruppim:potion_mix_10_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_10_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_0",
+    "model": "ruppim:potion_mix_11_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_1",
+    "model": "ruppim:potion_mix_11_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_2",
+    "model": "ruppim:potion_mix_11_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_3",
+    "model": "ruppim:potion_mix_11_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_4",
+    "model": "ruppim:potion_mix_11_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_5",
+    "model": "ruppim:potion_mix_11_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_6",
+    "model": "ruppim:potion_mix_11_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_7",
+    "model": "ruppim:potion_mix_11_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_8",
+    "model": "ruppim:potion_mix_11_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_9",
+    "model": "ruppim:potion_mix_11_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_10",
+    "model": "ruppim:potion_mix_11_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_12",
+    "model": "ruppim:potion_mix_11_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_13",
+    "model": "ruppim:potion_mix_11_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_11_14",
+    "model": "ruppim:potion_mix_11_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_11_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_0",
+    "model": "ruppim:potion_mix_12_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_1",
+    "model": "ruppim:potion_mix_12_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_2",
+    "model": "ruppim:potion_mix_12_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_3",
+    "model": "ruppim:potion_mix_12_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_4",
+    "model": "ruppim:potion_mix_12_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_5",
+    "model": "ruppim:potion_mix_12_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_6",
+    "model": "ruppim:potion_mix_12_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_7",
+    "model": "ruppim:potion_mix_12_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_8",
+    "model": "ruppim:potion_mix_12_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_9",
+    "model": "ruppim:potion_mix_12_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_10",
+    "model": "ruppim:potion_mix_12_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_11",
+    "model": "ruppim:potion_mix_12_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_13",
+    "model": "ruppim:potion_mix_12_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_12_14",
+    "model": "ruppim:potion_mix_12_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_12_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_0",
+    "model": "ruppim:potion_mix_13_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_1",
+    "model": "ruppim:potion_mix_13_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_2",
+    "model": "ruppim:potion_mix_13_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_3",
+    "model": "ruppim:potion_mix_13_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_4",
+    "model": "ruppim:potion_mix_13_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_5",
+    "model": "ruppim:potion_mix_13_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_6",
+    "model": "ruppim:potion_mix_13_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_7",
+    "model": "ruppim:potion_mix_13_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_8",
+    "model": "ruppim:potion_mix_13_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_9",
+    "model": "ruppim:potion_mix_13_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_10",
+    "model": "ruppim:potion_mix_13_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_11",
+    "model": "ruppim:potion_mix_13_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_12",
+    "model": "ruppim:potion_mix_13_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_13_14",
+    "model": "ruppim:potion_mix_13_14",
+    "bedrock_options": {
+     "icon": "ruppim_mix_13_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_0",
+    "model": "ruppim:potion_mix_14_0",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_1",
+    "model": "ruppim:potion_mix_14_1",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_2",
+    "model": "ruppim:potion_mix_14_2",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_3",
+    "model": "ruppim:potion_mix_14_3",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_4",
+    "model": "ruppim:potion_mix_14_4",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_5",
+    "model": "ruppim:potion_mix_14_5",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_6",
+    "model": "ruppim:potion_mix_14_6",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_7",
+    "model": "ruppim:potion_mix_14_7",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_8",
+    "model": "ruppim:potion_mix_14_8",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_9",
+    "model": "ruppim:potion_mix_14_9",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_10",
+    "model": "ruppim:potion_mix_14_10",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_11",
+    "model": "ruppim:potion_mix_14_11",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_12",
+    "model": "ruppim:potion_mix_14_12",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_mix_14_13",
+    "model": "ruppim:potion_mix_14_13",
+    "bedrock_options": {
+     "icon": "ruppim_mix_14_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     }
+    }
+   }
+  ],
+  "minecraft:splash_potion": [
+   {
+    "bedrock_identifier": "ruppim:potion_splash_0",
+    "model": "ruppim:potion_splash_0",
+    "bedrock_options": {
+     "icon": "ruppim_s_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_1",
+    "model": "ruppim:potion_splash_1",
+    "bedrock_options": {
+     "icon": "ruppim_s_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_2",
+    "model": "ruppim:potion_splash_2",
+    "bedrock_options": {
+     "icon": "ruppim_s_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_3",
+    "model": "ruppim:potion_splash_3",
+    "bedrock_options": {
+     "icon": "ruppim_s_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_4",
+    "model": "ruppim:potion_splash_4",
+    "bedrock_options": {
+     "icon": "ruppim_s_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_5",
+    "model": "ruppim:potion_splash_5",
+    "bedrock_options": {
+     "icon": "ruppim_s_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_6",
+    "model": "ruppim:potion_splash_6",
+    "bedrock_options": {
+     "icon": "ruppim_s_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_7",
+    "model": "ruppim:potion_splash_7",
+    "bedrock_options": {
+     "icon": "ruppim_s_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_8",
+    "model": "ruppim:potion_splash_8",
+    "bedrock_options": {
+     "icon": "ruppim_s_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_9",
+    "model": "ruppim:potion_splash_9",
+    "bedrock_options": {
+     "icon": "ruppim_s_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_10",
+    "model": "ruppim:potion_splash_10",
+    "bedrock_options": {
+     "icon": "ruppim_s_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_11",
+    "model": "ruppim:potion_splash_11",
+    "bedrock_options": {
+     "icon": "ruppim_s_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_12",
+    "model": "ruppim:potion_splash_12",
+    "bedrock_options": {
+     "icon": "ruppim_s_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_13",
+    "model": "ruppim:potion_splash_13",
+    "bedrock_options": {
+     "icon": "ruppim_s_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_14",
+    "model": "ruppim:potion_splash_14",
+    "bedrock_options": {
+     "icon": "ruppim_s_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_15",
+    "model": "ruppim:potion_splash_15",
+    "bedrock_options": {
+     "icon": "ruppim_s_15"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_16",
+    "model": "ruppim:potion_splash_16",
+    "bedrock_options": {
+     "icon": "ruppim_s_16"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_17",
+    "model": "ruppim:potion_splash_17",
+    "bedrock_options": {
+     "icon": "ruppim_s_17"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_18",
+    "model": "ruppim:potion_splash_18",
+    "bedrock_options": {
+     "icon": "ruppim_s_18"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_19",
+    "model": "ruppim:potion_splash_19",
+    "bedrock_options": {
+     "icon": "ruppim_s_19"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_20",
+    "model": "ruppim:potion_splash_20",
+    "bedrock_options": {
+     "icon": "ruppim_s_20"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_21",
+    "model": "ruppim:potion_splash_21",
+    "bedrock_options": {
+     "icon": "ruppim_s_21"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_22",
+    "model": "ruppim:potion_splash_22",
+    "bedrock_options": {
+     "icon": "ruppim_s_22"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_23",
+    "model": "ruppim:potion_splash_23",
+    "bedrock_options": {
+     "icon": "ruppim_s_23"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_24",
+    "model": "ruppim:potion_splash_24",
+    "bedrock_options": {
+     "icon": "ruppim_s_24"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_25",
+    "model": "ruppim:potion_splash_25",
+    "bedrock_options": {
+     "icon": "ruppim_s_25"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_26",
+    "model": "ruppim:potion_splash_26",
+    "bedrock_options": {
+     "icon": "ruppim_s_26"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_27",
+    "model": "ruppim:potion_splash_27",
+    "bedrock_options": {
+     "icon": "ruppim_s_27"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_28",
+    "model": "ruppim:potion_splash_28",
+    "bedrock_options": {
+     "icon": "ruppim_s_28"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_29",
+    "model": "ruppim:potion_splash_29",
+    "bedrock_options": {
+     "icon": "ruppim_s_29"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_30",
+    "model": "ruppim:potion_splash_30",
+    "bedrock_options": {
+     "icon": "ruppim_s_30"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_31",
+    "model": "ruppim:potion_splash_31",
+    "bedrock_options": {
+     "icon": "ruppim_s_31"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_32",
+    "model": "ruppim:potion_splash_32",
+    "bedrock_options": {
+     "icon": "ruppim_s_32"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_33",
+    "model": "ruppim:potion_splash_33",
+    "bedrock_options": {
+     "icon": "ruppim_s_33"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_34",
+    "model": "ruppim:potion_splash_34",
+    "bedrock_options": {
+     "icon": "ruppim_s_34"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_35",
+    "model": "ruppim:potion_splash_35",
+    "bedrock_options": {
+     "icon": "ruppim_s_35"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_36",
+    "model": "ruppim:potion_splash_36",
+    "bedrock_options": {
+     "icon": "ruppim_s_36"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_37",
+    "model": "ruppim:potion_splash_37",
+    "bedrock_options": {
+     "icon": "ruppim_s_37"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_38",
+    "model": "ruppim:potion_splash_38",
+    "bedrock_options": {
+     "icon": "ruppim_s_38"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_39",
+    "model": "ruppim:potion_splash_39",
+    "bedrock_options": {
+     "icon": "ruppim_s_39"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_40",
+    "model": "ruppim:potion_splash_40",
+    "bedrock_options": {
+     "icon": "ruppim_s_40"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_41",
+    "model": "ruppim:potion_splash_41",
+    "bedrock_options": {
+     "icon": "ruppim_s_41"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_42",
+    "model": "ruppim:potion_splash_42",
+    "bedrock_options": {
+     "icon": "ruppim_s_42"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_43",
+    "model": "ruppim:potion_splash_43",
+    "bedrock_options": {
+     "icon": "ruppim_s_43"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_44",
+    "model": "ruppim:potion_splash_44",
+    "bedrock_options": {
+     "icon": "ruppim_s_44"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_45",
+    "model": "ruppim:potion_splash_45",
+    "bedrock_options": {
+     "icon": "ruppim_s_45"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_46",
+    "model": "ruppim:potion_splash_46",
+    "bedrock_options": {
+     "icon": "ruppim_s_46"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_splash_47",
+    "model": "ruppim:potion_splash_47",
+    "bedrock_options": {
+     "icon": "ruppim_s_47"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   }
+  ],
+  "minecraft:lingering_potion": [
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_0",
+    "model": "ruppim:potion_lingering_0",
+    "bedrock_options": {
+     "icon": "ruppim_l_0"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_1",
+    "model": "ruppim:potion_lingering_1",
+    "bedrock_options": {
+     "icon": "ruppim_l_1"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_2",
+    "model": "ruppim:potion_lingering_2",
+    "bedrock_options": {
+     "icon": "ruppim_l_2"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_3",
+    "model": "ruppim:potion_lingering_3",
+    "bedrock_options": {
+     "icon": "ruppim_l_3"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_4",
+    "model": "ruppim:potion_lingering_4",
+    "bedrock_options": {
+     "icon": "ruppim_l_4"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_5",
+    "model": "ruppim:potion_lingering_5",
+    "bedrock_options": {
+     "icon": "ruppim_l_5"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_6",
+    "model": "ruppim:potion_lingering_6",
+    "bedrock_options": {
+     "icon": "ruppim_l_6"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_7",
+    "model": "ruppim:potion_lingering_7",
+    "bedrock_options": {
+     "icon": "ruppim_l_7"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_8",
+    "model": "ruppim:potion_lingering_8",
+    "bedrock_options": {
+     "icon": "ruppim_l_8"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_9",
+    "model": "ruppim:potion_lingering_9",
+    "bedrock_options": {
+     "icon": "ruppim_l_9"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_10",
+    "model": "ruppim:potion_lingering_10",
+    "bedrock_options": {
+     "icon": "ruppim_l_10"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_11",
+    "model": "ruppim:potion_lingering_11",
+    "bedrock_options": {
+     "icon": "ruppim_l_11"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_12",
+    "model": "ruppim:potion_lingering_12",
+    "bedrock_options": {
+     "icon": "ruppim_l_12"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_13",
+    "model": "ruppim:potion_lingering_13",
+    "bedrock_options": {
+     "icon": "ruppim_l_13"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_14",
+    "model": "ruppim:potion_lingering_14",
+    "bedrock_options": {
+     "icon": "ruppim_l_14"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_15",
+    "model": "ruppim:potion_lingering_15",
+    "bedrock_options": {
+     "icon": "ruppim_l_15"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_16",
+    "model": "ruppim:potion_lingering_16",
+    "bedrock_options": {
+     "icon": "ruppim_l_16"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_17",
+    "model": "ruppim:potion_lingering_17",
+    "bedrock_options": {
+     "icon": "ruppim_l_17"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_18",
+    "model": "ruppim:potion_lingering_18",
+    "bedrock_options": {
+     "icon": "ruppim_l_18"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_19",
+    "model": "ruppim:potion_lingering_19",
+    "bedrock_options": {
+     "icon": "ruppim_l_19"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_20",
+    "model": "ruppim:potion_lingering_20",
+    "bedrock_options": {
+     "icon": "ruppim_l_20"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_21",
+    "model": "ruppim:potion_lingering_21",
+    "bedrock_options": {
+     "icon": "ruppim_l_21"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_22",
+    "model": "ruppim:potion_lingering_22",
+    "bedrock_options": {
+     "icon": "ruppim_l_22"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_23",
+    "model": "ruppim:potion_lingering_23",
+    "bedrock_options": {
+     "icon": "ruppim_l_23"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_24",
+    "model": "ruppim:potion_lingering_24",
+    "bedrock_options": {
+     "icon": "ruppim_l_24"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_25",
+    "model": "ruppim:potion_lingering_25",
+    "bedrock_options": {
+     "icon": "ruppim_l_25"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_26",
+    "model": "ruppim:potion_lingering_26",
+    "bedrock_options": {
+     "icon": "ruppim_l_26"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_27",
+    "model": "ruppim:potion_lingering_27",
+    "bedrock_options": {
+     "icon": "ruppim_l_27"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_28",
+    "model": "ruppim:potion_lingering_28",
+    "bedrock_options": {
+     "icon": "ruppim_l_28"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_29",
+    "model": "ruppim:potion_lingering_29",
+    "bedrock_options": {
+     "icon": "ruppim_l_29"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_30",
+    "model": "ruppim:potion_lingering_30",
+    "bedrock_options": {
+     "icon": "ruppim_l_30"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_31",
+    "model": "ruppim:potion_lingering_31",
+    "bedrock_options": {
+     "icon": "ruppim_l_31"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_32",
+    "model": "ruppim:potion_lingering_32",
+    "bedrock_options": {
+     "icon": "ruppim_l_32"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_33",
+    "model": "ruppim:potion_lingering_33",
+    "bedrock_options": {
+     "icon": "ruppim_l_33"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_34",
+    "model": "ruppim:potion_lingering_34",
+    "bedrock_options": {
+     "icon": "ruppim_l_34"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_35",
+    "model": "ruppim:potion_lingering_35",
+    "bedrock_options": {
+     "icon": "ruppim_l_35"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_36",
+    "model": "ruppim:potion_lingering_36",
+    "bedrock_options": {
+     "icon": "ruppim_l_36"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_37",
+    "model": "ruppim:potion_lingering_37",
+    "bedrock_options": {
+     "icon": "ruppim_l_37"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_38",
+    "model": "ruppim:potion_lingering_38",
+    "bedrock_options": {
+     "icon": "ruppim_l_38"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_39",
+    "model": "ruppim:potion_lingering_39",
+    "bedrock_options": {
+     "icon": "ruppim_l_39"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_40",
+    "model": "ruppim:potion_lingering_40",
+    "bedrock_options": {
+     "icon": "ruppim_l_40"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_41",
+    "model": "ruppim:potion_lingering_41",
+    "bedrock_options": {
+     "icon": "ruppim_l_41"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_42",
+    "model": "ruppim:potion_lingering_42",
+    "bedrock_options": {
+     "icon": "ruppim_l_42"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_43",
+    "model": "ruppim:potion_lingering_43",
+    "bedrock_options": {
+     "icon": "ruppim_l_43"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_44",
+    "model": "ruppim:potion_lingering_44",
+    "bedrock_options": {
+     "icon": "ruppim_l_44"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_45",
+    "model": "ruppim:potion_lingering_45",
+    "bedrock_options": {
+     "icon": "ruppim_l_45"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_46",
+    "model": "ruppim:potion_lingering_46",
+    "bedrock_options": {
+     "icon": "ruppim_l_46"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "bedrock_identifier": "ruppim:potion_lingering_47",
+    "model": "ruppim:potion_lingering_47",
+    "bedrock_options": {
+     "icon": "ruppim_l_47"
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   }
+  ]
+ }
+}
