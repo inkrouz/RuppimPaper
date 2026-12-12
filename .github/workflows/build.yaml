@@ -6,16 +6,10 @@
 
 name: Build Paper
 
+# Ruppim: upstream Paper CI is manual-only now. The real server jar is built
+# by "Ruppim Build" (ruppim-build.yml) on every push.
 on:
-  pull_request:
-    types:
-      - opened
-      - reopened
-      - synchronize
-      - labeled
-  push:
-    branches-ignore:
-      - main
+  workflow_dispatch:
 
 jobs:
   build:
