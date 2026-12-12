@@ -18,6 +18,7 @@ import org.bukkit.event.inventory.InventoryClickEvent;
 import org.bukkit.event.inventory.InventoryCloseEvent;
 import org.bukkit.event.inventory.InventoryDragEvent;
 import org.bukkit.event.player.PlayerInteractEvent;
+import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.inventory.EquipmentSlot;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.InventoryHolder;
@@ -26,7 +27,9 @@ import org.bukkit.plugin.Plugin;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.IdentityHashMap;
+import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 
@@ -43,6 +46,9 @@ public final class AnvilListener implements Listener {
     private final boolean sneakVanilla;
     private final boolean entityWindow;
     private final Set<Menu> menus = Collections.newSetFromMap(new IdentityHashMap<>());
+    /** Когда игроку в последний раз открывали меню: частые клики по наковальне не должны открывать окна одно поверх другого. */
+    private final Map<UUID, Long> lastOpen = new HashMap<>();
+    private static final long OPEN_COOLDOWN_MS = 700;
 
     public AnvilListener(Plugin plugin, boolean sneakVanilla, boolean entityWindow) {
         this.plugin = plugin;
@@ -62,6 +68,11 @@ public final class AnvilListener implements Listener {
     }
 
     private void open(Player player) {
+        // уже открыто наше меню: второе окно поверх него рассинхронизирует Geyser и ломает все остальные окна
+        if (player.getOpenInventory().getTopInventory().getHolder() instanceof Menu) return;
+        long now = System.currentTimeMillis();
+        Long last = lastOpen.put(player.getUniqueId(), now);
+        if (last != null && now - last < OPEN_COOLDOWN_MS) return;
         Menu menu = new Menu(player.getUniqueId(), sneakVanilla, entityWindow);
         menus.add(menu);
         if (player.openInventory(menu.inventory) == null) menus.remove(menu);
@@ -137,6 +148,11 @@ public final class AnvilListener implements Listener {
     public void onDrag(InventoryDragEvent event) {
         if (event.getView().getTopInventory().getHolder() instanceof Menu menu
                 && (menu.closed || event.getRawSlots().stream().anyMatch(slot -> slot < menu.inventory.getSize()))) event.setCancelled(true);
+    }
+
+    @EventHandler
+    public void onQuit(PlayerQuitEvent event) {
+        lastOpen.remove(event.getPlayer().getUniqueId());
     }
 
     @EventHandler
