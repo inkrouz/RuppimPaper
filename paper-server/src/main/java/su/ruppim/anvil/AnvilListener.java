@@ -31,16 +31,23 @@ import java.util.Set;
 import java.util.UUID;
 
 public final class AnvilListener implements Listener {
-    private static final int FIRST = 10, SECOND = 12, RESULT = 15, HELP = 4;
-    /** Три невидимых символа в начале названия: по ним Geyser открывает окно через невидимую сущность inventoryui:inventoryui. */
+    private static final int FIRST = 10, SECOND = 12, RESULT = 15, HELP = 4, PLUS = 11, ARROW = 13;
+    /**
+     * Три невидимых символа в начале названия: по ним RupGeyser открывает окно через невидимую сущность
+     * inventoryui:inventoryui. Эта сущность привязана к игроку и ломает инвентарь, поэтому по умолчанию маркер
+     * выключен (geyser-entity-window: false) и окно открывается обычным путём Geyser, без сущности.
+     */
     public static final String MARKER = "\u200B\u200C\u200B";
+    private static final String TITLE = "Наковальня";
     private final Plugin plugin;
     private final boolean sneakVanilla;
+    private final boolean entityWindow;
     private final Set<Menu> menus = Collections.newSetFromMap(new IdentityHashMap<>());
 
-    public AnvilListener(Plugin plugin, boolean sneakVanilla) {
+    public AnvilListener(Plugin plugin, boolean sneakVanilla, boolean entityWindow) {
         this.plugin = plugin;
         this.sneakVanilla = sneakVanilla;
+        this.entityWindow = entityWindow;
     }
 
     @EventHandler(priority = EventPriority.HIGHEST)
@@ -55,7 +62,7 @@ public final class AnvilListener implements Listener {
     }
 
     private void open(Player player) {
-        Menu menu = new Menu(player.getUniqueId(), sneakVanilla);
+        Menu menu = new Menu(player.getUniqueId(), sneakVanilla, entityWindow);
         menus.add(menu);
         if (player.openInventory(menu.inventory) == null) menus.remove(menu);
     }
@@ -98,6 +105,12 @@ public final class AnvilListener implements Listener {
         }
         if (slot >= menu.inventory.getSize()) return;
         if ((slot == FIRST || slot == SECOND) && (event.getClick() == ClickType.LEFT || event.getClick() == ClickType.RIGHT)) {
+            if (Recipes.isPotion(event.getCursor())) {
+                // зелья в наковальне не совмещаются, класть их сюда незачем
+                event.setCancelled(true);
+                player.sendMessage("§cСовмещение зелий в наковальне отключено.");
+                return;
+            }
             Bukkit.getScheduler().runTask(plugin, () -> {
                 if (!menu.closed) menu.refresh();
             });
@@ -112,8 +125,9 @@ public final class AnvilListener implements Listener {
             return;
         }
         // Resolve from current server slots and debit before handing out any output.
-        menu.consume(FIRST, result.firstUsed());
-        menu.consume(SECOND, result.secondUsed());
+        int[] order = menu.order();
+        menu.consume(order[0], result.firstUsed());
+        menu.consume(order[1], result.secondUsed());
         menu.refresh();
         Recipes.pay(player, result);
         give(player, result.item());
@@ -171,9 +185,22 @@ public final class AnvilListener implements Listener {
         player.getInventory().addItem(item.clone()).values().forEach(left -> player.getWorld().dropItemNaturally(player.getLocation(), left));
     }
 
-    private static ItemStack icon(Material material, String name) {
+    private static ItemStack icon(Material material, String name, String... lore) {
         ItemStack item = new ItemStack(material);
-        item.editMeta(meta -> meta.setDisplayName(name));
+        item.editMeta(meta -> {
+            meta.setDisplayName(name);
+            if (lore.length > 0) meta.setLore(java.util.List.of(lore));
+        });
+        return item;
+    }
+
+    /** Серое стекло-заполнитель, как в наковальне Ruppim: без названия и подсказки. */
+    private static ItemStack filler() {
+        ItemStack item = new ItemStack(Material.GRAY_STAINED_GLASS_PANE);
+        item.editMeta(meta -> {
+            meta.setDisplayName("§r ");
+            meta.setHideTooltip(true);
+        });
         return item;
     }
 
@@ -182,34 +209,70 @@ public final class AnvilListener implements Listener {
         final Inventory inventory;
         boolean closed;
 
-        Menu(UUID owner, boolean sneakVanilla) {
+        Menu(UUID owner, boolean sneakVanilla, boolean entityWindow) {
             this.owner = owner;
-            inventory = Bukkit.createInventory(this, 27, net.kyori.adventure.text.Component.text(MARKER + "Наковальня"));
-            inventory.setItem(HELP, icon(Material.NAME_TAG, sneakVanilla ? "Сменить имя или открыть ванильную наковальню: Shift + ПКМ" : "Наковальня Ruppim"));
-            inventory.setItem(11, icon(Material.ANVIL, "+"));
-            inventory.setItem(13, icon(Material.ARROW, "Результат →"));
+            inventory = Bukkit.createInventory(this, 27, net.kyori.adventure.text.Component.text((entityWindow ? MARKER : "") + TITLE));
+            // как в Ruppim: всё, кроме двух входов и результата, залито серым стеклом
+            for (int slot = 0; slot < inventory.getSize(); slot++) {
+                if (slot != FIRST && slot != SECOND && slot != RESULT) inventory.setItem(slot, filler());
+            }
+            inventory.setItem(HELP, sneakVanilla
+                    ? icon(Material.NAME_TAG, "§r§eПереименовать", "§r§7Shift + ПКМ по наковальне открывает ванильное окно с переименованием")
+                    : icon(Material.NAME_TAG, "§r§eНаковальня Ruppim"));
+            inventory.setItem(PLUS, icon(Material.ANVIL, "§r§f+  §7книга, материал или предмет"));
+            inventory.setItem(ARROW, icon(Material.ARROW, "§r§f=  §7результат справа"));
+            refresh();
         }
 
         @Override
         public Inventory getInventory() { return inventory; }
 
-        Recipes.Result recipe() { return Recipes.compute(inventory.getItem(FIRST), inventory.getItem(SECOND)); }
+        /** Предмет и книга/материал в любом порядке: {слот предмета, слот книги}. */
+        int[] order() {
+            ItemStack a = inventory.getItem(FIRST);
+            ItemStack b = inventory.getItem(SECOND);
+            boolean aEmpty = a == null || a.isEmpty();
+            boolean bEmpty = b == null || b.isEmpty();
+            if ((!aEmpty && a.getType() == Material.ENCHANTED_BOOK && !bEmpty && b.getType() != Material.ENCHANTED_BOOK)
+                    || (aEmpty && !bEmpty)) {
+                return new int[]{SECOND, FIRST};
+            }
+            return new int[]{FIRST, SECOND};
+        }
+
+        Recipes.Result recipe() {
+            int[] order = order();
+            return Recipes.compute(inventory.getItem(order[0]), inventory.getItem(order[1]));
+        }
 
         void consume(int slot, int count) {
             ItemStack item = inventory.getItem(slot);
-            inventory.setItem(slot, item.getAmount() == count ? null : item.asQuantity(item.getAmount() - count));
+            if (item == null || item.isEmpty()) return;
+            inventory.setItem(slot, item.getAmount() <= count ? null : item.asQuantity(item.getAmount() - count));
         }
 
         void refresh() {
             var result = recipe();
             if (result == null) {
-                inventory.setItem(RESULT, null);
+                ItemStack first = inventory.getItem(FIRST);
+                ItemStack second = inventory.getItem(SECOND);
+                boolean any = first != null && !first.isEmpty() && second != null && !second.isEmpty();
+                if (!any) {
+                    inventory.setItem(RESULT, icon(Material.BARRIER, "§r§7Результат"));
+                } else {
+                    int[] order = order();
+                    String reason = Recipes.explain(inventory.getItem(order[0]), inventory.getItem(order[1]));
+                    inventory.setItem(RESULT, reason == null
+                            ? icon(Material.BARRIER, "§r§cЭти предметы нельзя совместить")
+                            : icon(Material.BARRIER, "§r§cЭти предметы нельзя совместить", "§r§7" + reason));
+                }
                 return;
             }
             ItemStack preview = result.item().clone();
             preview.editMeta(meta -> {
                 var lore = meta.getLore() == null ? new ArrayList<String>() : new ArrayList<>(meta.getLore());
-                lore.add("Стоимость: " + result.levels() + " ур. (нажмите, чтобы забрать)");
+                lore.add("§r§aНажмите, чтобы забрать");
+                lore.add("§r§7Стоимость: " + result.levels() + " ур.");
                 meta.setLore(lore);
             });
             inventory.setItem(RESULT, preview);

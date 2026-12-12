@@ -11,11 +11,8 @@ import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.Damageable;
 import org.bukkit.inventory.meta.EnchantmentStorageMeta;
 import org.bukkit.inventory.meta.ItemMeta;
-import org.bukkit.inventory.meta.PotionMeta;
 import org.bukkit.inventory.meta.Repairable;
 import org.bukkit.persistence.PersistentDataType;
-import org.bukkit.potion.PotionEffect;
-import org.bukkit.potion.PotionEffectType;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -55,7 +52,6 @@ final class Recipes {
     private static final Map<String, Set<Integer>> VANILLA = Map.of(
             "protection", Set.of(5), "unbreaking", Set.of(4, 5), "sharpness", Set.of(6, 7),
             "efficiency", Set.of(6, 7, 8, 9, 10), "fortune", Set.of(4, 5, 7));
-    private static final NamespacedKey MIX = new NamespacedKey("ruppim", "mixed_potion_kinds");
 
     record Result(ItemStack item, int levels, int firstUsed, int secondUsed) {}
 
@@ -85,7 +81,7 @@ final class Recipes {
 
     static Result compute(ItemStack first, ItemStack second) {
         if (first == null || first.isEmpty() || second == null || second.isEmpty()) return null;
-        if (first.getType() == Material.POTION && second.getType() == Material.POTION) return mix(first, second);
+        if (isPotion(first) || isPotion(second)) return null;
         if (first.getAmount() != 1) return null;
         if (second.getType() != Material.ENCHANTED_BOOK) return repair(first, second);
         if (second.getAmount() != 1) return null;
@@ -190,46 +186,22 @@ final class Recipes {
         return new Result(output, (int) Math.min(Integer.MAX_VALUE, (long) levels + prior + bookPenalty), 1, used);
     }
 
-    private static Result mix(ItemStack first, ItemStack second) {
-        if (first.getAmount() != second.getAmount()) return null;
-        PotionMeta a = (PotionMeta) first.getItemMeta();
-        PotionMeta b = (PotionMeta) second.getItemMeta();
-        List<PotionEffect> aEffects = effects(a);
-        List<PotionEffect> bEffects = effects(b);
-        if (aEffects.isEmpty() || bEffects.isEmpty()) return null;
-        Set<String> kinds = new java.util.LinkedHashSet<>();
-        for (PotionMeta meta : List.of(a, b)) {
-            String stored = meta.getPersistentDataContainer().get(MIX, PersistentDataType.STRING);
-            if (stored != null) kinds.addAll(List.of(stored.split(",")));
-            else if (meta.getBasePotionType() != null) kinds.add(meta.getBasePotionType().getKey().getKey().replaceFirst("^(long_|strong_)", ""));
-        }
-        if (kinds.contains("turtle_master") && (kinds.contains("healing") || kinds.contains("regeneration"))) return null;
-        Map<PotionEffectType, PotionEffect> merged = new LinkedHashMap<>();
-        for (List<PotionEffect> pair : List.of(aEffects, bEffects)) {
-            for (PotionEffect effect : pair) merged.merge(effect.getType(), effect, (left, right) -> new PotionEffect(left.getType(),
-                    left.isInfinite() || right.isInfinite() ? PotionEffect.INFINITE_DURATION : Math.max(left.getDuration(), right.getDuration()),
-                    Math.max(left.getAmplifier(), right.getAmplifier())));
-        }
-        if (merged.size() > 5) return null;
-        ItemStack output = new ItemStack(Material.POTION);
-        PotionMeta meta = (PotionMeta) output.getItemMeta();
-        meta.setMaxStackSize(Math.max(first.getAmount(), Math.min(first.getMaxStackSize(), second.getMaxStackSize())));
-        meta.setDisplayName("Смешанное зелье");
-        meta.getPersistentDataContainer().set(MIX, PersistentDataType.STRING, String.join(",", kinds));
-        merged.values().forEach(effect -> meta.addCustomEffect(effect, true));
-        meta.setLore(merged.values().stream().map(effect -> {
-            String key = effect.getType().getKey().getKey().replace('_', ' ');
-            return "§9" + key + " " + (effect.getAmplifier() + 1) + (effect.isInfinite() ? " ∞" : " · " + effect.getDuration() / 20 + " с");
-        }).toList());
-        output.setItemMeta(meta);
-        output.setAmount(first.getAmount());
-        return new Result(output, 5, first.getAmount(), second.getAmount());
+    /** Зелья (обычные, взрывные, туманные): совмещение в наковальне отключено. */
+    static boolean isPotion(ItemStack item) {
+        if (item == null) return false;
+        Material type = item.getType();
+        return type == Material.POTION || type == Material.SPLASH_POTION || type == Material.LINGERING_POTION;
     }
 
-    private static List<PotionEffect> effects(PotionMeta meta) {
-        List<PotionEffect> effects = new ArrayList<>(meta.getCustomEffects());
-        if (meta.getBasePotionType() != null) effects.addAll(meta.getBasePotionType().getPotionEffects());
-        return effects;
+    /** Почему для этой пары нет результата, словами для игрока. null, если объяснять нечего. */
+    static String explain(ItemStack target, ItemStack material) {
+        if (target == null || target.isEmpty() || material == null || material.isEmpty()) return null;
+        if (compute(target, material) != null) return null;
+        if (isPotion(target) || isPotion(material)) return "Совмещение зелий в наковальне отключено";
+        if (material.getType() != Material.ENCHANTED_BOOK) return "Слева предмет, справа книга, материал или такой же предмет";
+        if (target.getAmount() != 1) return "Предмет должен быть один, а не стопка";
+        if (material.getAmount() != 1) return "Книга должна быть одна";
+        return "Эта книга ничего не улучшает у этого предмета";
     }
 
     static boolean canPay(Player player, Result result) {
