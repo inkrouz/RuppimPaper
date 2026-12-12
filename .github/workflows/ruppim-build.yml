@@ -30,6 +30,7 @@ jobs:
           echo "Paperclip: $JAR"
           mkdir -p build-ruppim/classes build-ruppim/res/ruppim
           cp ruppim/potions/RuppimPotions-paper.jar build-ruppim/res/ruppim/RuppimPotions.jar
+          cp ruppim/anvil/RuppimAnvil-paper.jar build-ruppim/res/ruppim/RuppimAnvil.jar
           javac -encoding UTF-8 --release 25 -cp "$JAR" -d build-ruppim/classes ruppim/launcher/src/su/ruppim/launcher/RuppimLauncher.java
           cp "$JAR" ruppim-paper.jar
           jar --update --file ruppim-paper.jar --main-class su.ruppim.launcher.RuppimLauncher -C build-ruppim/classes . -C build-ruppim/res .

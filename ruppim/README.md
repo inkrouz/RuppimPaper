@@ -20,3 +20,14 @@ Workflow `Ruppim Build` собирает Paperclip-ядро и вшивает в
 Каждое зелье получает модель предмета `ruppim:potion_N` (взрывные `potion_splash_N`, туманные `potion_lingering_N`, смеси из двух видов `potion_mix_A_B`, прочие смеси `potion_47`). В `geyser/ruppim_potions.json` для каждой модели описан кастомный предмет Geyser с `max_stack_size` 64 (питьевые ещё с анимацией питья) и иконкой `ruppim_<p|s|l|mix>_...` из `ruppim_icons.mcpack`. Номера зелий взяты из `PotionVariants`/`PotionType` форка Ruppim.
 Файл маппинга кладётся в `Geyser-Spigot/custom_mappings/`, пак в `Geyser-Spigot/packs/`. `launcher/RuppimLauncher.java` делает это сам и ставит плагин в `plugins/` (jar с лаунчером собирается из ядра Paperclip отдельно).
 Java-клиент такие предметы покажет без текстуры: сервер рассчитан на Bedrock-клиентов.
+
+## Наковальня Ruppim (замена ванильной)
+`anvil/` — плагин RuppimAnvil (jar: `anvil/RuppimAnvil-paper.jar`, ставится лаунчером в `plugins/`). ПКМ по наковальне открывает меню на 27 слотов вместо ванильного окна: книги с кастомными чарами и повышенными уровнями, совмещение питьевых зелий, починка. Правила взяты из Ruppim (`Recipes`), стоимость в уровнях, максимум 39.
+
+Geyser: название окна начинается с маркера U+200B U+200C U+200B. RupGeyser по нему открывает меню через невидимую сущность `inventoryui:inventoryui` (без фейк-блока), нужен ресурспак InventoryUI из RupGeyser. Java-клиент видит обычное серверное меню.
+
+- Shift + ПКМ открывает ванильную наковальню (переименование). Отключается: `vanilla-on-sneak: false` в `plugins/RuppimAnvil/config.yml`.
+- `/rup-anvil` меню без блока, `/rup-charm <id> <level>` книга чара (op), `/rup-trash [material]` фильтр «Очистки».
+- `charm-effects: false` отключает эффекты чар, если они уже работают из RupGeyser (иначе сработают дважды).
+
+Статус: компилируется против paper-api 26.3 build 273, на живом сервере не запускался.
