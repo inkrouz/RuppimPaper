@@ -53,7 +53,7 @@ final class Recipes {
             "protection", Set.of(5), "unbreaking", Set.of(4, 5), "sharpness", Set.of(6, 7),
             "efficiency", Set.of(6, 7, 8, 9, 10), "fortune", Set.of(4, 5, 7));
 
-    record Result(ItemStack item, int levels, int firstUsed, int secondUsed) {}
+    record Result(ItemStack item, int levels, int firstUsed, int secondUsed, int limit) {}
 
     static int level(ItemStack item, String id) {
         return item == null || !item.hasItemMeta() ? 0 : item.getItemMeta().getPersistentDataContainer()
@@ -85,6 +85,14 @@ final class Recipes {
         if (first.getAmount() != 1) return null;
         if (second.getType() != Material.ENCHANTED_BOOK) return repair(first, second);
         if (second.getAmount() != 1) return null;
+        // книги плагина RuppimEnchantsPaper считаются по его правилам
+        if (PluginCharms.hasCustom(second)) return PluginCharms.combine(first, second);
+        Result result = computeBook(first, second);
+        if (result == null && PluginCharms.isSpecial(second)) return PluginCharms.combine(first, second);
+        return result;
+    }
+
+    private static Result computeBook(ItemStack first, ItemStack second) {
         ItemStack output = first.clone();
         ItemMeta meta = output.getItemMeta();
         if (meta == null) return null;
@@ -151,7 +159,7 @@ final class Recipes {
             cost = used;
         } else if (first.getType() == second.getType() && second.getAmount() == 1 && second.getItemMeta() instanceof Damageable other) {
             // Do not silently discard unique charm data on the sacrificed item.
-            if (CHARMS.stream().anyMatch(charm -> level(second, charm.id) > 0)) return null;
+            if (CHARMS.stream().anyMatch(charm -> level(second, charm.id) > 0) || PluginCharms.hasCustom(second)) return null;
             int currentDamage = meta.getDamage();
             int improved = (int) Math.max(0, currentDamage + (long) other.getDamage() - max - max * 12L / 100);
             cost = mergeEnchantments(first, meta, other.getEnchants(), false);
@@ -183,7 +191,7 @@ final class Recipes {
         int bookPenalty = second.getItemMeta() instanceof Repairable r ? r.getRepairCost() : 0;
         if (meta instanceof Repairable r) r.setRepairCost((int) Math.min(Integer.MAX_VALUE, 2L * Math.max(prior, bookPenalty) + 1));
         output.setItemMeta(meta);
-        return new Result(output, (int) Math.min(Integer.MAX_VALUE, (long) levels + prior + bookPenalty), 1, used);
+        return new Result(output, (int) Math.min(Integer.MAX_VALUE, (long) levels + prior + bookPenalty), 1, used, 39);
     }
 
     /** Зелья (обычные, взрывные, туманные): совмещение в наковальне отключено. */
@@ -205,7 +213,7 @@ final class Recipes {
     }
 
     static boolean canPay(Player player, Result result) {
-        return player.getGameMode() == GameMode.CREATIVE || (result.levels <= 39 && player.getLevel() >= result.levels);
+        return player.getGameMode() == GameMode.CREATIVE || (result.levels <= result.limit && player.getLevel() >= result.levels);
     }
 
     static void pay(Player player, Result result) {
