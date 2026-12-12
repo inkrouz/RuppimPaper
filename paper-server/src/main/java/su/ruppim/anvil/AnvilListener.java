@@ -132,7 +132,7 @@ public final class AnvilListener implements Listener {
         var result = menu.recipe();
         if (result == null) return;
         if (!Recipes.canPay(player, result)) {
-            player.sendMessage(result.levels() > 39 ? "Слишком дорого (больше 39 уровней)." : "Нужно уровней: " + result.levels());
+            player.sendMessage(result.levels() > result.limit() ? "Слишком дорого (больше " + result.limit() + " уровней)." : "Нужно уровней: " + result.levels());
             return;
         }
         // Resolve from current server slots and debit before handing out any output.
