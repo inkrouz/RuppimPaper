@@ -74,19 +74,10 @@ public final class RuppimAnvilCore implements Plugin {
         this.saveDefaultConfig();
         this.reloadConfig();
         Bukkit.getPluginManager().addPermission(new Permission("ruppimanvil.remote", PermissionDefault.OP));
-        Bukkit.getPluginManager().addPermission(new Permission("ruppimanvil.give", PermissionDefault.OP));
-        Bukkit.getPluginManager().addPermission(new Permission("ruppimanvil.trash", PermissionDefault.TRUE));
 
         this.anvil = new AnvilListener(this, this.config.getBoolean("vanilla-on-sneak", true), this.config.getBoolean("geyser-entity-window", false));
         Bukkit.getPluginManager().registerEvents(this.anvil, this);
         this.register("rup-anvil", "Открыть наковальню Ruppim без блока", "/rup-anvil", "ruppimanvil.remote", this.anvil::command);
-        this.register("rup-charm", "Выдать книгу с кастомным чаром", "/rup-charm <id> <level>", "ruppimanvil.give", this.anvil::command);
-        if (this.config.getBoolean("charm-effects", true)) {
-            CharmEffects effects = new CharmEffects(this);
-            Bukkit.getPluginManager().registerEvents(effects, this);
-            this.register("rup-trash", "Фильтр «Очистки» на инструменте в руке", "/rup-trash [material]", "ruppimanvil.trash",
-                (sender, command, label, args) -> effects.trash(sender, args));
-        }
         this.logger.info("Ruppim anvil enabled (built into the server core)");
     }
 
@@ -166,10 +157,8 @@ public final class RuppimAnvilCore implements Plugin {
         }
         YamlConfiguration defaults = new YamlConfiguration();
         defaults.set("vanilla-on-sneak", true);
-        defaults.set("charm-effects", true);
         defaults.set("geyser-entity-window", false);
         defaults.options().header("vanilla-on-sneak: Shift + right click on an anvil opens the vanilla anvil (rename). false = no vanilla anvil at all.\n"
-            + "charm-effects: effects of custom charms (drill, magnet, autosmelt...). Disable if they already work from another plugin.\n"
             + "geyser-entity-window: open the menu for Bedrock through the invisible inventoryui entity of RupGeyser. Off by default: that entity breaks the player's inventory.");
         this.dataFolder.mkdirs();
         try {

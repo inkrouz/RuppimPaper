@@ -83,24 +83,8 @@ public final class AnvilListener implements Listener {
             sender.sendMessage("Команда доступна игроку в игре.");
             return true;
         }
-        if (command.getName().equals("rup-anvil")) {
-            if (args.length != 0) return false;
-            open(player);
-        } else {
-            if (args.length == 2) {
-                try {
-                    ItemStack book = Recipes.book(args[0], Integer.parseInt(args[1]));
-                    if (book != null) {
-                        give(player, book);
-                        return true;
-                    }
-                } catch (NumberFormatException ignored) {
-                }
-            }
-            sender.sendMessage("Чары: " + String.join(", ", Recipes.CHARMS.stream().map(Recipes.Charm::id).toList())
-                    + "; повышенные уровни: protection, unbreaking, sharpness, efficiency, fortune.");
-            return false;
-        }
+        if (args.length != 0) return false;
+        open(player);
         return true;
     }
 

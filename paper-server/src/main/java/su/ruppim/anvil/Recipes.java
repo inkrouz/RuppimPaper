@@ -2,8 +2,6 @@ package su.ruppim.anvil;
 
 import org.bukkit.GameMode;
 import org.bukkit.Material;
-import org.bukkit.NamespacedKey;
-import org.bukkit.Registry;
 import org.bukkit.Sound;
 import org.bukkit.enchantments.Enchantment;
 import org.bukkit.entity.Player;
@@ -12,72 +10,17 @@ import org.bukkit.inventory.meta.Damageable;
 import org.bukkit.inventory.meta.EnchantmentStorageMeta;
 import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.inventory.meta.Repairable;
-import org.bukkit.persistence.PersistentDataType;
 
-import java.util.ArrayList;
 import java.util.LinkedHashMap;
-import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
 final class Recipes {
-    record Charm(String id, String name, int limit, String targets) {
-        NamespacedKey key() {
-            return new NamespacedKey("ruppim", "charm_" + id);
-        }
-
-        boolean accepts(Material material) {
-            String type = material.name();
-            for (String target : targets.split(" ")) {
-                if (type.equals(target) || type.endsWith("_" + target)) return true;
-            }
-            return false;
-        }
-    }
-
-    static final List<Charm> CHARMS = List.of(
-            new Charm("drill", "Бур", 2, "PICKAXE SHOVEL"),
-            new Charm("lumberjack", "Лесник", 1, "AXE"),
-            new Charm("lavawalker", "Лаваход", 2, "BOOTS"),
-            new Charm("magnet", "Магнит", 1, "PICKAXE SHOVEL AXE HOE SHEARS"),
-            new Charm("auto_smelt", "Автопереплавка", 1, "PICKAXE"),
-            new Charm("poison", "Яд", 1, "SWORD"),
-            new Charm("teleport", "Телепорт", 1, "BOW CROSSBOW TRIDENT"),
-            new Charm("protector", "Защитник", 1, "HOE"),
-            new Charm("farmer", "Фермер", 1, "HOE"),
-            new Charm("vacuum", "Пылесос", 1, "SHULKER_BOX"),
-            new Charm("chance", "Шанс", 1, ""),
-            new Charm("trash", "Очистка", 1, "PICKAXE SHOVEL AXE HOE"));
-
     private static final Map<String, Set<Integer>> VANILLA = Map.of(
             "protection", Set.of(5), "unbreaking", Set.of(4, 5), "sharpness", Set.of(6, 7),
             "efficiency", Set.of(6, 7, 8, 9, 10), "fortune", Set.of(4, 5, 7));
 
     record Result(ItemStack item, int levels, int firstUsed, int secondUsed, int limit) {}
-
-    static int level(ItemStack item, String id) {
-        return item == null || !item.hasItemMeta() ? 0 : item.getItemMeta().getPersistentDataContainer()
-                .getOrDefault(new NamespacedKey("ruppim", "charm_" + id), PersistentDataType.INTEGER, 0);
-    }
-
-    static ItemStack book(String id, int level) {
-        ItemStack book = new ItemStack(Material.ENCHANTED_BOOK);
-        EnchantmentStorageMeta meta = (EnchantmentStorageMeta) book.getItemMeta();
-        for (Charm charm : CHARMS) {
-            if (!charm.id.equals(id) || level < 1 || level > charm.limit) continue;
-            meta.getPersistentDataContainer().set(charm.key(), PersistentDataType.INTEGER, level);
-            meta.setDisplayName(charm.name + " " + level);
-            meta.setEnchantmentGlintOverride(true);
-            book.setItemMeta(meta);
-            return book;
-        }
-        if (!VANILLA.getOrDefault(id, Set.of()).contains(level)) return null;
-        Enchantment enchantment = Registry.ENCHANTMENT.get(NamespacedKey.minecraft(id));
-        if (enchantment == null) return null;
-        meta.addStoredEnchant(enchantment, level, true);
-        book.setItemMeta(meta);
-        return book;
-    }
 
     static Result compute(ItemStack first, ItemStack second) {
         if (first == null || first.isEmpty() || second == null || second.isEmpty()) return null;
@@ -96,31 +39,8 @@ final class Recipes {
         ItemStack output = first.clone();
         ItemMeta meta = output.getItemMeta();
         if (meta == null) return null;
-        int levels = 0;
-        boolean isBook = meta instanceof EnchantmentStorageMeta;
-        var data = meta.getPersistentDataContainer();
-        boolean custom = false;
-        for (Charm charm : CHARMS) {
-            int added = level(second, charm.id);
-            if (added < 1 || added > charm.limit) continue;
-            custom = true;
-            if (!isBook && !charm.accepts(first.getType())
-                    && !(charm.id.equals("chance") && first.getType().getMaxDurability() > 0)) continue;
-            int old = level(first, charm.id);
-            int next = Math.min(charm.limit, old == added ? old + 1 : Math.max(old, added));
-            if (next <= old) continue;
-            data.set(charm.key(), PersistentDataType.INTEGER, next);
-            List<String> lore = meta.getLore() == null ? new ArrayList<>() : new ArrayList<>(meta.getLore());
-            lore.remove(charm.name + " " + old);
-            lore.add(charm.name + " " + next);
-            meta.setLore(lore);
-            meta.setEnchantmentGlintOverride(true);
-            levels += 2 * (next - old);
-        }
-        if (!custom) {
-            if (!(second.getItemMeta() instanceof EnchantmentStorageMeta source)) return null;
-            levels = mergeEnchantments(first, meta, source.getStoredEnchants(), true);
-        }
+        if (!(second.getItemMeta() instanceof EnchantmentStorageMeta source)) return null;
+        int levels = mergeEnchantments(first, meta, source.getStoredEnchants(), true);
         return levels == 0 ? null : finish(output, meta, second, levels, 1);
     }
 
@@ -158,8 +78,8 @@ final class Recipes {
             meta.setDamage((int) Math.max(0, meta.getDamage() - (long) used * quarter));
             cost = used;
         } else if (first.getType() == second.getType() && second.getAmount() == 1 && second.getItemMeta() instanceof Damageable other) {
-            // Do not silently discard unique charm data on the sacrificed item.
-            if (CHARMS.stream().anyMatch(charm -> level(second, charm.id) > 0) || PluginCharms.hasCustom(second)) return null;
+            // Do not silently discard custom enchants of the plugin on the sacrificed item.
+            if (PluginCharms.hasCustom(second)) return null;
             int currentDamage = meta.getDamage();
             int improved = (int) Math.max(0, currentDamage + (long) other.getDamage() - max - max * 12L / 100);
             cost = mergeEnchantments(first, meta, other.getEnchants(), false);
