@@ -79,6 +79,10 @@ public final class RuppimAnvilCore implements Plugin {
         Bukkit.getPluginManager().registerEvents(this.anvil, this);
         Bukkit.getPluginManager().registerEvents(new su.ruppim.command.NamespaceBlocker(), this);
         this.register("rup-anvil", "Открыть наковальню Ruppim без блока", "/rup-anvil", "ruppimanvil.remote", this.anvil::command);
+        su.ruppim.command.Shortcuts.register(this::register);
+        su.ruppim.optimize.Optimizer optimizer = new su.ruppim.optimize.Optimizer(this.dataFolder);
+        Bukkit.getPluginManager().registerEvents(optimizer, this);
+        optimizer.applyAll();
         this.logger.info("Ruppim anvil enabled (built into the server core)");
     }
 
