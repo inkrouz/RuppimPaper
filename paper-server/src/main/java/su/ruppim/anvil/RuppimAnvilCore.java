@@ -79,6 +79,7 @@ public final class RuppimAnvilCore implements Plugin {
 
         this.anvil = new AnvilListener(this, this.config.getBoolean("vanilla-on-sneak", true), this.config.getBoolean("geyser-entity-window", false));
         Bukkit.getPluginManager().registerEvents(this.anvil, this);
+        Bukkit.getPluginManager().registerEvents(new su.ruppim.command.NamespaceBlocker(), this);
         this.register("rup-anvil", "Открыть наковальню Ruppim без блока", "/rup-anvil", "ruppimanvil.remote", this.anvil::command);
         this.register("rup-charm", "Выдать книгу с кастомным чаром", "/rup-charm <id> <level>", "ruppimanvil.give", this.anvil::command);
         if (this.config.getBoolean("charm-effects", true)) {

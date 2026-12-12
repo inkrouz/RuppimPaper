@@ -148,7 +148,7 @@ public class SpigotConfig {
             }
         }
         SpigotConfig.tabComplete = SpigotConfig.getInt("commands.tab-complete", 0);
-        SpigotConfig.sendNamespaced = SpigotConfig.getBoolean("commands.send-namespaced", true);
+        SpigotConfig.sendNamespaced = false; // Ruppim - never show "namespace:command" to players
     }
 
     public static String whitelistMessage;
