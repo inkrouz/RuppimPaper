@@ -34,7 +34,7 @@ import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.BlockStateMeta;
 import org.bukkit.inventory.meta.Damageable;
 import org.bukkit.persistence.PersistentDataType;
-import org.bukkit.plugin.java.JavaPlugin;
+import org.bukkit.plugin.Plugin;
 import org.bukkit.potion.PotionEffect;
 import org.bukkit.potion.PotionEffectType;
 
@@ -61,13 +61,13 @@ public final class CharmEffects implements Listener {
             "totem_of_undying", "nether_star", "ancient_debris", "amethyst_shard", "ender_pearl", "experience_bottle",
             "golden_apple", "enchanted_golden_apple", "netherite_scrap");
 
-    private final JavaPlugin plugin;
+    private final Plugin plugin;
     private final Set<UUID> extraBreaks = new HashSet<>();
     private final Map<UUID, MineFace> faces = new HashMap<>();
     private final Map<UUID, Long> poisonTimes = new HashMap<>();
     private final Map<UUID, Long> chopTimes = new HashMap<>();
 
-    public CharmEffects(JavaPlugin plugin) { this.plugin = plugin; }
+    public CharmEffects(Plugin plugin) { this.plugin = plugin; }
 
     private record MineFace(Block block, BlockFace face) {}
 

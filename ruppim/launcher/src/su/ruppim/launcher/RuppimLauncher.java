@@ -19,10 +19,13 @@ public final class RuppimLauncher {
         } catch (IOException e) {
             System.err.println("[Ruppim] Failed to install RuppimPotions: " + e);
         }
+        // The anvil is built into the server core now; remove the old standalone plugin so it is not loaded twice.
         try {
-            installPlugin("RuppimAnvil");
+            if (Files.deleteIfExists(Path.of("plugins", "RuppimAnvil.jar"))) {
+                System.out.println("[Ruppim] Removed old plugins/RuppimAnvil.jar (anvil is built into the core)");
+            }
         } catch (IOException e) {
-            System.err.println("[Ruppim] Failed to install RuppimAnvil: " + e);
+            System.err.println("[Ruppim] Could not remove old plugins/RuppimAnvil.jar, delete it manually: " + e);
         }
         io.papermc.paperclip.Main.main(args);
     }

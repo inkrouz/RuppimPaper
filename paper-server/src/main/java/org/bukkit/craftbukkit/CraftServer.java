@@ -575,6 +575,7 @@ public final class CraftServer implements Server {
         }
 
         if (type == PluginLoadOrder.POSTWORLD) {
+            su.ruppim.anvil.RuppimAnvilCore.enable(); // Ruppim - anvil is built into the core
             // Spigot start - Allow vanilla commands to be forced to be the main command
             this.commandMap.setFallbackCommands();
             // Spigot end
@@ -586,6 +587,7 @@ public final class CraftServer implements Server {
     }
 
     public void disablePlugins() {
+        su.ruppim.anvil.RuppimAnvilCore.disable(); // Ruppim - anvil is built into the core
         this.pluginManager.disablePlugins();
     }
 

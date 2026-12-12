@@ -22,7 +22,7 @@ import org.bukkit.inventory.EquipmentSlot;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.InventoryHolder;
 import org.bukkit.inventory.ItemStack;
-import org.bukkit.plugin.java.JavaPlugin;
+import org.bukkit.plugin.Plugin;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -34,11 +34,11 @@ public final class AnvilListener implements Listener {
     private static final int FIRST = 10, SECOND = 12, RESULT = 15, HELP = 4;
     /** Три невидимых символа в начале названия: по ним Geyser открывает окно через невидимую сущность inventoryui:inventoryui. */
     public static final String MARKER = "\u200B\u200C\u200B";
-    private final JavaPlugin plugin;
+    private final Plugin plugin;
     private final boolean sneakVanilla;
     private final Set<Menu> menus = Collections.newSetFromMap(new IdentityHashMap<>());
 
-    public AnvilListener(JavaPlugin plugin, boolean sneakVanilla) {
+    public AnvilListener(Plugin plugin, boolean sneakVanilla) {
         this.plugin = plugin;
         this.sneakVanilla = sneakVanilla;
     }

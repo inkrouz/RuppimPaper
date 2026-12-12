@@ -18,7 +18,7 @@ public final class RuppimLauncher {
     public static void main(String[] args) throws Exception {
         try {
             install("/ruppim/RuppimPotions.jar", Path.of("plugins", "RuppimPotions.jar"));
-            install("/ruppim/RuppimAnvil.jar", Path.of("plugins", "RuppimAnvil.jar"));
+            Files.deleteIfExists(Path.of("plugins", "RuppimAnvil.jar")); // anvil is built into the core now
             // Копия для отдельного Geyser (standalone или на прокси).
             install("/ruppim/geyser/ruppim_potions.json", Path.of("plugins", "RuppimPotions", "geyser", "ruppim_potions.json"));
             install("/ruppim/geyser/ruppim_icons.mcpack", Path.of("plugins", "RuppimPotions", "geyser", "ruppim_icons.mcpack"));
