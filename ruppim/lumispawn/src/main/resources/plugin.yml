@@ -1,0 +1,17 @@
+name: LumiSpawn
+main: dev.lumispawn.LumiSpawn
+version: "2.0.0"
+api-version: "26.1"
+load: POSTWORLD
+softdepend: [LuckPerms]
+description: /spawn, защита спавна, телепорт новичков и после смерти (Paper + Geyser)
+author: LumiSpawn
+commands:
+  spawn:
+    description: Телепорт на спавн
+    usage: /spawn
+permissions:
+  lumispawn.protect.bypass: {default: op, description: Ломать и строить на спавне}
+  lumispawn.use: {default: true, description: Команда /spawn}
+  lumispawn.reload: {default: op, description: /spawn reload}
+  lumispawn.delay.bypass: {default: op, description: Телепорт без задержки}

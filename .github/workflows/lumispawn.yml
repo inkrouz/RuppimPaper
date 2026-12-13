@@ -1,0 +1,17 @@
+name: LumiSpawn
+on:
+  workflow_dispatch:
+  push:
+    paths: ["ruppim/lumispawn/**", ".github/workflows/lumispawn.yml"]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 25}
+      - run: bash ./gradlew -p ruppim/lumispawn build --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LumiSpawn
+          path: ruppim/lumispawn/build/libs/*.jar
