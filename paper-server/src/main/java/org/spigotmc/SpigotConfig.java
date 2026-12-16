@@ -333,7 +333,12 @@ public class SpigotConfig {
     public static List<String> disabledAdvancements;
     private static void disabledAdvancements() {
         SpigotConfig.disableAdvancementSaving = SpigotConfig.getBoolean("advancements.disable-saving", false);
-        SpigotConfig.disabledAdvancements = SpigotConfig.getList("advancements.disabled", List.of("minecraft:story/disabled"));
+        SpigotConfig.disabledAdvancements = SpigotConfig.getList("advancements.disabled", List.of("*"));
+        // Ruppim start - advancements are off by default; the old Spigot default value of existing configs counts as "off" too
+        if (SpigotConfig.disabledAdvancements.equals(List.of("minecraft:story/disabled"))) {
+            SpigotConfig.disabledAdvancements = List.of("*");
+        }
+        // Ruppim end
     }
 
     public static boolean logVillagerDeaths;

@@ -1,0 +1,37 @@
+name: ruppim-edits
+# Applies tools/ruppim_edits.py on top of the vanilla sources, checks that it compiles,
+# rebuilds the patches and commits them back to this branch.
+on:
+  push:
+    branches: [dev]
+    paths: ["tools/ruppim_edits.py", ".github/workflows/ruppim-edits.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  edits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 25}
+      - name: Apply patches + edits + compile
+        run: |
+          set -o pipefail
+          { bash ./gradlew applyPatches --no-daemon \
+            && python3 tools/ruppim_edits.py \
+            && bash ./gradlew :paper-server:compileJava --no-daemon; } 2>&1 | tee build.log
+      - name: Rebuild patches and push
+        run: |
+          bash ./gradlew rebuildPatches --no-daemon 2>&1 | tail -20
+          git config user.name "ruppim-bot"; git config user.email "ruppim-bot@users.noreply.github.com"
+          git add -A paper-server/patches
+          git status --short | head -20
+          git diff --cached --quiet && echo "no patch changes" || { git commit -m "Ruppim: enchant limit 1000, no death messages, no advancements"; git push origin HEAD:dev; }
+      - name: Report
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "job: ${{ job.status }}"; echo '```'; grep -E "OK |SKIP|MISSING|error:|FAILED|BUILD|warning: \[" build.log | head -40; echo '```'; } > body.md
+          gh api repos/${{ github.repository }}/commits/${{ github.sha }}/comments -F body=@body.md
