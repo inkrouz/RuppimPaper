@@ -1,0 +1,24 @@
+name: ruppim-probe
+on:
+  push:
+    branches: [dev]
+    paths: [".github/workflows/ruppim-probe.yml", "tools/probe.sh"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 25}
+      - name: applyPatches
+        run: bash ./gradlew applyPatches --no-daemon --stacktrace 2>&1 | tail -40
+      - name: Probe
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash tools/probe.sh > probe.md 2>&1 || true
+          head -c 60000 probe.md > body.md
+          gh api repos/${{ github.repository }}/commits/${{ github.sha }}/comments -F body=@body.md
