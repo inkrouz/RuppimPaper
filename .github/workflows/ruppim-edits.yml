@@ -18,6 +18,7 @@ jobs:
       - name: Apply patches + edits + compile
         run: |
           set -o pipefail
+          git config --global user.name "ruppim-bot"; git config --global user.email "ruppim-bot@users.noreply.github.com"
           { bash ./gradlew applyPatches --no-daemon \
             && python3 tools/ruppim_edits.py \
             && bash ./gradlew :paper-server:compileJava --no-daemon; } 2>&1 | tee build.log
