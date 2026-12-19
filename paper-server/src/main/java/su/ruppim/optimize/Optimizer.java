@@ -37,6 +37,10 @@ public final class Optimizer implements Listener {
         defaults.set("activation-range.misc", 8);
         defaults.set("merge-radius.item", 3.5);
         defaults.set("merge-radius.exp", 4.0);
+        defaults.set("hopper.transfer-ticks", 8);
+        defaults.set("hopper.check-ticks", 8);
+        defaults.set("nerf-spawner-mobs", true);
+        defaults.set("keep-spawn-in-memory", false);
         if (!file.exists()) {
             try {
                 defaults.save(file);
@@ -77,6 +81,11 @@ public final class Optimizer implements Listener {
         // здесь больший радиус означает меньше предметов и опыта на земле
         spigot.itemMerge = Math.max(spigot.itemMerge, config.getDouble("merge-radius.item"));
         spigot.expMerge = Math.max(spigot.expMerge, config.getDouble("merge-radius.exp"));
+        // воронки: чем больше интервал, тем реже проверки (только повышаем)
+        spigot.hopperTransfer = Math.max(spigot.hopperTransfer, config.getInt("hopper.transfer-ticks"));
+        spigot.hopperCheck = Math.max(spigot.hopperCheck, config.getInt("hopper.check-ticks"));
+        if (config.getBoolean("nerf-spawner-mobs")) spigot.nerfSpawnerMobs = true;
+        if (!config.getBoolean("keep-spawn-in-memory")) world.setKeepSpawnInMemory(false);
         Bukkit.getLogger().info("[RuppimOptimize] Применено к миру " + world.getName());
     }
 

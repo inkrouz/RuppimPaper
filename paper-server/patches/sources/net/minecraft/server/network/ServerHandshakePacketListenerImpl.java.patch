@@ -10,7 +10,7 @@
 +    static final java.util.regex.Pattern PROP_PATTERN = java.util.regex.Pattern.compile("\\w{0,16}");
 +    // Spigot end
 +    // Paper start - Connection throttle
-+    private static final java.util.Map<java.net.InetAddress, Long> throttleTracker = new java.util.HashMap<>();
++    private static final java.util.Map<java.net.InetAddress, long[]> throttleTracker = new java.util.HashMap<>(); // {windowStart, attempts}
 +    private static int throttleCounter = 0;
 +    // Paper end - Connection throttle
 +    private static final boolean BYPASS_HOSTCHECK = Boolean.getBoolean("Paper.bypassHostCheck"); // Paper
@@ -52,21 +52,20 @@
 +                java.net.InetAddress address = socketAddress.getAddress();
 +
 +                synchronized (ServerHandshakePacketListenerImpl.throttleTracker) {
-+                    if (ServerHandshakePacketListenerImpl.throttleTracker.containsKey(address) && currentTime - ServerHandshakePacketListenerImpl.throttleTracker.get(address) < connectionThrottle) {
-+                        ServerHandshakePacketListenerImpl.throttleTracker.put(address, currentTime);
++                    final long[] state = ServerHandshakePacketListenerImpl.throttleTracker.get(address); // Ruppim - fixed window, rejected attempts never extend the block
++                    if (state == null || currentTime - state[0] >= connectionThrottle) {
++                        ServerHandshakePacketListenerImpl.throttleTracker.put(address, new long[] {currentTime, 1L});
++                    } else if (++state[1] > 6L) { // Ruppim - tolerate several logins per window from one IP (NAT, Bedrock via Geyser)
 +                        Component chatmessage = io.papermc.paper.adventure.PaperAdventure.asVanilla(io.papermc.paper.configuration.GlobalConfiguration.get().messages.kick.connectionThrottle);
 +                        this.connection.send(new ClientboundLoginDisconnectPacket(chatmessage));
 +                        this.connection.disconnect(chatmessage);
 +                        return;
 +                    }
-+
-+                    ServerHandshakePacketListenerImpl.throttleTracker.put(address, currentTime);
 +                    ServerHandshakePacketListenerImpl.throttleCounter++;
 +                    if (ServerHandshakePacketListenerImpl.throttleCounter > 200) {
 +                        ServerHandshakePacketListenerImpl.throttleCounter = 0;
-+
 +                        // Cleanup stale entries
-+                        ServerHandshakePacketListenerImpl.throttleTracker.values().removeIf(time -> currentTime - time > connectionThrottle);
++                        ServerHandshakePacketListenerImpl.throttleTracker.values().removeIf(s -> currentTime - s[0] > connectionThrottle);
 +                    }
 +                }
 +            }

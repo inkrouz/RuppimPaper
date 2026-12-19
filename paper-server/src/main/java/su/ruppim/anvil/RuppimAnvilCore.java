@@ -78,6 +78,7 @@ public final class RuppimAnvilCore implements Plugin {
         this.anvil = new AnvilListener(this, this.config.getBoolean("vanilla-on-sneak", true), this.config.getBoolean("geyser-entity-window", false));
         Bukkit.getPluginManager().registerEvents(this.anvil, this);
         Bukkit.getPluginManager().registerEvents(new su.ruppim.command.NamespaceBlocker(), this);
+        Bukkit.getPluginManager().registerEvents(new su.ruppim.command.EnchantLimiter(), this);
         this.register("rup-anvil", "Открыть наковальню Ruppim без блока", "/rup-anvil", "ruppimanvil.remote", this.anvil::command);
         su.ruppim.command.Shortcuts.register(this::register);
         su.ruppim.optimize.Optimizer optimizer = new su.ruppim.optimize.Optimizer(this.dataFolder);
