@@ -22,29 +22,30 @@ final class Recipes {
 
     record Result(ItemStack item, int levels, int firstUsed, int secondUsed, int limit) {}
 
-    static Result compute(ItemStack first, ItemStack second) {
+    /** unlimited (OP): любые чары на любой предмет, несовместимые вместе, без лимита "слишком дорого". */
+    static Result compute(ItemStack first, ItemStack second, boolean unlimited) {
         if (first == null || first.isEmpty() || second == null || second.isEmpty()) return null;
         if (isPotion(first) || isPotion(second)) return null;
         if (first.getAmount() != 1) return null;
-        if (second.getType() != Material.ENCHANTED_BOOK) return repair(first, second);
+        if (second.getType() != Material.ENCHANTED_BOOK) return repair(first, second, unlimited);
         if (second.getAmount() != 1) return null;
         // книги плагина RuppimEnchantsPaper считаются по его правилам
         if (PluginCharms.hasCustom(second)) return PluginCharms.combine(first, second);
-        Result result = computeBook(first, second);
+        Result result = computeBook(first, second, unlimited);
         if (result == null && PluginCharms.isSpecial(second)) return PluginCharms.combine(first, second);
         return result;
     }
 
-    private static Result computeBook(ItemStack first, ItemStack second) {
+    private static Result computeBook(ItemStack first, ItemStack second, boolean unlimited) {
         ItemStack output = first.clone();
         ItemMeta meta = output.getItemMeta();
         if (meta == null) return null;
         if (!(second.getItemMeta() instanceof EnchantmentStorageMeta source)) return null;
-        int levels = mergeEnchantments(first, meta, source.getStoredEnchants(), true);
-        return levels == 0 ? null : finish(output, meta, second, levels, 1);
+        int levels = mergeEnchantments(first, meta, source.getStoredEnchants(), true, unlimited);
+        return levels == 0 ? null : finish(output, meta, second, levels, 1, unlimited);
     }
 
-    private static int mergeEnchantments(ItemStack target, ItemMeta meta, Map<Enchantment, Integer> additions, boolean book) {
+    private static int mergeEnchantments(ItemStack target, ItemMeta meta, Map<Enchantment, Integer> additions, boolean book, boolean unlimited) {
         EnchantmentStorageMeta storage = meta instanceof EnchantmentStorageMeta m ? m : null;
         Map<Enchantment, Integer> existing = new LinkedHashMap<>(storage == null ? meta.getEnchants() : storage.getStoredEnchants());
         int cost = 0;
@@ -54,7 +55,7 @@ final class Recipes {
             int max = enchant.getMaxLevel();
             if (added > max && (!book || !enchant.getKey().getNamespace().equals("minecraft")
                     || !VANILLA.getOrDefault(enchant.getKey().getKey(), Set.of()).contains(added))) continue;
-            if ((storage == null && !enchant.canEnchantItem(target)) || existing.keySet().stream().anyMatch(e -> !e.equals(enchant) && e.conflictsWith(enchant))) continue;
+            if (!unlimited && ((storage == null && !enchant.canEnchantItem(target)) || existing.keySet().stream().anyMatch(e -> !e.equals(enchant) && e.conflictsWith(enchant)))) continue;
             int old = existing.getOrDefault(enchant, 0);
             int next = Math.min(Math.max(max, added), old == added ? old + 1 : Math.max(old, added));
             if (next <= old) continue;
@@ -66,7 +67,7 @@ final class Recipes {
         return cost;
     }
 
-    private static Result repair(ItemStack first, ItemStack second) {
+    private static Result repair(ItemStack first, ItemStack second, boolean unlimited) {
         if (!(first.getItemMeta() instanceof Damageable meta)) return null;
         int max = meta.hasMaxDamage() ? meta.getMaxDamage() : first.getType().getMaxDurability();
         if (max <= 0) return null;
@@ -82,11 +83,11 @@ final class Recipes {
             if (PluginCharms.hasCustom(second)) return null;
             int currentDamage = meta.getDamage();
             int improved = (int) Math.max(0, currentDamage + (long) other.getDamage() - max - max * 12L / 100);
-            cost = mergeEnchantments(first, meta, other.getEnchants(), false);
+            cost = mergeEnchantments(first, meta, other.getEnchants(), false, unlimited);
             if (improved < currentDamage) { meta.setDamage(improved); cost += 2; }
             used = 1;
         } else return null;
-        return cost == 0 ? null : finish(first.clone(), meta, second, cost, used);
+        return cost == 0 ? null : finish(first.clone(), meta, second, cost, used, unlimited);
     }
 
     private static boolean materialRepairs(Material target, Material material) {
@@ -106,12 +107,12 @@ final class Recipes {
         };
     }
 
-    private static Result finish(ItemStack output, ItemMeta meta, ItemStack second, int levels, int used) {
+    private static Result finish(ItemStack output, ItemMeta meta, ItemStack second, int levels, int used, boolean unlimited) {
         int prior = meta instanceof Repairable r ? r.getRepairCost() : 0;
         int bookPenalty = second.getItemMeta() instanceof Repairable r ? r.getRepairCost() : 0;
         if (meta instanceof Repairable r) r.setRepairCost((int) Math.min(Integer.MAX_VALUE, 2L * Math.max(prior, bookPenalty) + 1));
         output.setItemMeta(meta);
-        return new Result(output, (int) Math.min(Integer.MAX_VALUE, (long) levels + prior + bookPenalty), 1, used, 39);
+        return new Result(output, (int) Math.min(Integer.MAX_VALUE, (long) levels + prior + bookPenalty), 1, used, unlimited ? Integer.MAX_VALUE : 39);
     }
 
     /** Зелья (обычные, взрывные, туманные): совмещение в наковальне отключено. */
@@ -122,9 +123,9 @@ final class Recipes {
     }
 
     /** Почему для этой пары нет результата, словами для игрока. null, если объяснять нечего. */
-    static String explain(ItemStack target, ItemStack material) {
+    static String explain(ItemStack target, ItemStack material, boolean unlimited) {
         if (target == null || target.isEmpty() || material == null || material.isEmpty()) return null;
-        if (compute(target, material) != null) return null;
+        if (compute(target, material, unlimited) != null) return null;
         if (isPotion(target) || isPotion(material)) return "Совмещение зелий в наковальне отключено";
         if (material.getType() != Material.ENCHANTED_BOOK) return "Слева предмет, справа книга, материал или такой же предмет";
         if (target.getAmount() != 1) return "Предмет должен быть один, а не стопка";
@@ -133,7 +134,7 @@ final class Recipes {
     }
 
     static boolean canPay(Player player, Result result) {
-        return player.getGameMode() == GameMode.CREATIVE || (result.levels <= result.limit && player.getLevel() >= result.levels);
+        return player.getGameMode() == GameMode.CREATIVE || ((player.isOp() || result.levels <= result.limit) && player.getLevel() >= result.levels);
     }
 
     static void pay(Player player, Result result) {

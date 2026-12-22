@@ -240,9 +240,15 @@ public final class AnvilListener implements Listener {
             return new int[]{FIRST, SECOND};
         }
 
+        /** OP проверяется при каждом расчёте: после /deop обход пропадает сразу. */
+        private boolean unlimited() {
+            Player player = Bukkit.getPlayer(owner);
+            return player != null && player.isOp();
+        }
+
         Recipes.Result recipe() {
             int[] order = order();
-            return Recipes.compute(inventory.getItem(order[0]), inventory.getItem(order[1]));
+            return Recipes.compute(inventory.getItem(order[0]), inventory.getItem(order[1]), unlimited());
         }
 
         void consume(int slot, int count) {
@@ -261,7 +267,7 @@ public final class AnvilListener implements Listener {
                     inventory.setItem(RESULT, icon(Material.BARRIER, "§r§7Результат"));
                 } else {
                     int[] order = order();
-                    String reason = Recipes.explain(inventory.getItem(order[0]), inventory.getItem(order[1]));
+                    String reason = Recipes.explain(inventory.getItem(order[0]), inventory.getItem(order[1]), unlimited());
                     inventory.setItem(RESULT, reason == null
                             ? icon(Material.BARRIER, "§r§cЭти предметы нельзя совместить")
                             : icon(Material.BARRIER, "§r§cЭти предметы нельзя совместить", "§r§7" + reason));
