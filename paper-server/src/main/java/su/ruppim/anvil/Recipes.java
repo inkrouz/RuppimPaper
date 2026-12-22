@@ -55,7 +55,8 @@ final class Recipes {
             int max = enchant.getMaxLevel();
             if (added > max && (!book || !enchant.getKey().getNamespace().equals("minecraft")
                     || !VANILLA.getOrDefault(enchant.getKey().getKey(), Set.of()).contains(added))) continue;
-            if (!unlimited && ((storage == null && !enchant.canEnchantItem(target)) || existing.keySet().stream().anyMatch(e -> !e.equals(enchant) && e.conflictsWith(enchant)))) continue;
+            // ванильные чары совмещаются все (защита + огнеупорность + взрывоустойчивость и т.д.)
+            if (!unlimited && ((storage == null && !enchant.canEnchantItem(target)) || existing.keySet().stream().anyMatch(e -> !e.equals(enchant) && !(isVanilla(e) && isVanilla(enchant)) && e.conflictsWith(enchant)))) continue;
             int old = existing.getOrDefault(enchant, 0);
             int next = Math.min(Math.max(max, added), old == added ? old + 1 : Math.max(old, added));
             if (next <= old) continue;
@@ -65,6 +66,10 @@ final class Recipes {
             cost += book ? Math.max(1, next - old) : next;
         }
         return cost;
+    }
+
+    private static boolean isVanilla(Enchantment enchant) {
+        return enchant.getKey().getNamespace().equals("minecraft");
     }
 
     private static Result repair(ItemStack first, ItemStack second, boolean unlimited) {
@@ -108,11 +113,11 @@ final class Recipes {
     }
 
     private static Result finish(ItemStack output, ItemMeta meta, ItemStack second, int levels, int used, boolean unlimited) {
-        int prior = meta instanceof Repairable r ? r.getRepairCost() : 0;
-        int bookPenalty = second.getItemMeta() instanceof Repairable r ? r.getRepairCost() : 0;
-        if (meta instanceof Repairable r) r.setRepairCost((int) Math.min(Integer.MAX_VALUE, 2L * Math.max(prior, bookPenalty) + 1));
+        // без штрафа за прошлые использования наковальни: иначе после пары книг уже "слишком дорого"
+        if (meta instanceof Repairable r) r.setRepairCost(0);
         output.setItemMeta(meta);
-        return new Result(output, (int) Math.min(Integer.MAX_VALUE, (long) levels + prior + bookPenalty), 1, used, unlimited ? Integer.MAX_VALUE : 39);
+        int limit = unlimited ? Integer.MAX_VALUE : 39;
+        return new Result(output, Math.min(levels, limit), 1, used, limit);
     }
 
     /** Зелья (обычные, взрывные, туманные): совмещение в наковальне отключено. */

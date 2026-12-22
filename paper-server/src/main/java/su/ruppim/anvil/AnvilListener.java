@@ -1,6 +1,7 @@
 package su.ruppim.anvil;
 
 import org.bukkit.Bukkit;
+import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.block.Block;
 import org.bukkit.command.Command;
@@ -64,16 +65,16 @@ public final class AnvilListener implements Listener {
                 || event.useInteractedBlock() == Event.Result.DENY || (sneakVanilla && player.isSneaking()) || block == null) return;
         if (block.getType() != Material.ANVIL && block.getType() != Material.CHIPPED_ANVIL && block.getType() != Material.DAMAGED_ANVIL) return;
         event.setCancelled(true);
-        open(player);
+        open(player, block.getLocation());
     }
 
-    private void open(Player player) {
+    private void open(Player player, Location anvil) {
         // уже открыто наше меню: второе окно поверх него рассинхронизирует Geyser и ломает все остальные окна
         if (player.getOpenInventory().getTopInventory().getHolder() instanceof Menu) return;
         long now = System.currentTimeMillis();
         Long last = lastOpen.put(player.getUniqueId(), now);
         if (last != null && now - last < OPEN_COOLDOWN_MS) return;
-        Menu menu = new Menu(player.getUniqueId(), sneakVanilla, entityWindow);
+        Menu menu = new Menu(player.getUniqueId(), anvil, entityWindow);
         menus.add(menu);
         if (player.openInventory(menu.inventory) == null) menus.remove(menu);
     }
@@ -84,7 +85,7 @@ public final class AnvilListener implements Listener {
             return true;
         }
         if (args.length != 0) return false;
-        open(player);
+        open(player, null);
         return true;
     }
 
@@ -112,6 +113,10 @@ public final class AnvilListener implements Listener {
             return;
         }
         event.setCancelled(true);
+        if (slot == HELP && (event.getClick() == ClickType.LEFT || event.getClick() == ClickType.RIGHT)) {
+            openVanilla(player, menu);
+            return;
+        }
         if (slot != RESULT || (event.getClick() != ClickType.LEFT && event.getClick() != ClickType.RIGHT)) return;
         var result = menu.recipe();
         if (result == null) return;
@@ -126,6 +131,17 @@ public final class AnvilListener implements Listener {
         menu.refresh();
         Recipes.pay(player, result);
         give(player, result.item());
+    }
+
+    /** Закрываем своё меню (вещи вернутся игроку) и чуть позже открываем ванильную наковальню: Geyser не успевает сменить окно в тот же тик. */
+    private void openVanilla(Player player, Menu menu) {
+        Bukkit.getScheduler().runTask(plugin, () -> {
+            if (menu.closed) return;
+            player.closeInventory();
+            Bukkit.getScheduler().runTaskLater(plugin, () -> {
+                if (player.isOnline() && !player.isDead()) player.openAnvil(menu.anvil, true);
+            }, 5L);
+        });
     }
 
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
@@ -207,18 +223,19 @@ public final class AnvilListener implements Listener {
     private static final class Menu implements InventoryHolder {
         final UUID owner;
         final Inventory inventory;
+        /** Блок наковальни, по которому кликнули; null для /rup-anvil. */
+        final Location anvil;
         boolean closed;
 
-        Menu(UUID owner, boolean sneakVanilla, boolean entityWindow) {
+        Menu(UUID owner, Location anvil, boolean entityWindow) {
             this.owner = owner;
+            this.anvil = anvil;
             inventory = Bukkit.createInventory(this, 27, net.kyori.adventure.text.Component.text((entityWindow ? MARKER : "") + TITLE));
             // как в Ruppim: всё, кроме двух входов и результата, залито серым стеклом
             for (int slot = 0; slot < inventory.getSize(); slot++) {
                 if (slot != FIRST && slot != SECOND && slot != RESULT) inventory.setItem(slot, filler());
             }
-            inventory.setItem(HELP, sneakVanilla
-                    ? icon(Material.NAME_TAG, "§r§eПереименовать", "§r§7Shift + ПКМ по наковальне открывает ванильное окно с переименованием")
-                    : icon(Material.NAME_TAG, "§r§eНаковальня Ruppim"));
+            inventory.setItem(HELP, icon(Material.ANVIL, "§r§eВанильная наковальня", "§r§7Нажмите, чтобы открыть (переименование)"));
             inventory.setItem(PLUS, icon(Material.ANVIL, "§r§f+  §7книга, материал или предмет"));
             inventory.setItem(ARROW, icon(Material.ARROW, "§r§f=  §7результат справа"));
             refresh();
