@@ -13,13 +13,8 @@ import org.bukkit.inventory.meta.Repairable;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
-import java.util.Set;
 
 final class Recipes {
-    private static final Map<String, Set<Integer>> VANILLA = Map.of(
-            "protection", Set.of(5), "unbreaking", Set.of(4, 5), "sharpness", Set.of(6, 7),
-            "efficiency", Set.of(6, 7, 8, 9, 10), "fortune", Set.of(4, 5, 7));
-
     record Result(ItemStack item, int levels, int firstUsed, int secondUsed, int limit) {}
 
     /** unlimited (OP): любые чары на любой предмет, несовместимые вместе, без лимита "слишком дорого". */
@@ -53,8 +48,8 @@ final class Recipes {
             Enchantment enchant = entry.getKey();
             int added = entry.getValue();
             int max = enchant.getMaxLevel();
-            if (added > max && (!book || !enchant.getKey().getNamespace().equals("minecraft")
-                    || !VANILLA.getOrDefault(enchant.getKey().getKey(), Set.of()).contains(added))) continue;
+            // ванильные чары принимаются любого уровня, у остальных предел свой
+            if (added > max && !isVanilla(enchant)) continue;
             // ванильные чары совмещаются все (защита + огнеупорность + взрывоустойчивость и т.д.)
             if (!unlimited && ((storage == null && !enchant.canEnchantItem(target)) || existing.keySet().stream().anyMatch(e -> !e.equals(enchant) && !(isVanilla(e) && isVanilla(enchant)) && e.conflictsWith(enchant)))) continue;
             int old = existing.getOrDefault(enchant, 0);
