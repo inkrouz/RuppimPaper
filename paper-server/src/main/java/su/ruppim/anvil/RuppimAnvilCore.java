@@ -80,8 +80,6 @@ public final class RuppimAnvilCore implements Plugin {
         Bukkit.getPluginManager().registerEvents(new su.ruppim.command.NamespaceBlocker(), this);
         Bukkit.getPluginManager().registerEvents(new su.ruppim.command.EnchantLimiter(), this);
         this.register("rup-anvil", "Открыть наковальню Ruppim без блока", "/rup-anvil", "ruppimanvil.remote", this.anvil::command);
-        Bukkit.getPluginManager().addPermission(new Permission("ruppim.allench", PermissionDefault.OP));
-        this.register("allench", "Наложить все ванильные чары на предмет в руке (OP)", "/allench", "ruppim.allench", su.ruppim.command.AllEnchant::run);
         su.ruppim.command.Shortcuts.register(this::register);
         su.ruppim.optimize.Optimizer optimizer = new su.ruppim.optimize.Optimizer(this.dataFolder);
         Bukkit.getPluginManager().registerEvents(optimizer, this);
